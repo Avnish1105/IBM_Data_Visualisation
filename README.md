@@ -64,7 +64,7 @@ The dashboard provides ten sections: overview, datasets, cleaning, distributions
 - [Streamlit application](p39_stage8_dashboard/app.py)
 - [Dashboard documentation](p39_stage8_dashboard/README.md)
 - [Chart-to-section mapping](p39_stage8_dashboard/chart_section_mapping.csv)
-- Deployment: **Deployment link to be added**
+- Live dashboard: [COVID-19 India: Waves, States and Testing](https://ibmdatavisualisation-3cxjfzzyig8js7xk4exxya.streamlit.app/)
 
 Run from the project root:
 
