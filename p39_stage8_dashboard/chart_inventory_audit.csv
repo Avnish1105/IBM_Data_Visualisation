@@ -1,0 +1,41 @@
+chart_filename,chart_title,chart_category,image_path,dashboard_section,displayed_more_than_once,missing_from_dashboard
+charts/01_overall_trends/confirmed_over_time.png,Confirmed Over Time,Overall trends,..\p39_stage6_visualisation\charts\01_overall_trends\confirmed_over_time.png,Key Visualisations,False,False
+charts/01_overall_trends/confirmed_7d_over_time.png,Confirmed 7D Over Time,Overall trends,..\p39_stage6_visualisation\charts\01_overall_trends\confirmed_7d_over_time.png,Key Visualisations,False,False
+charts/01_overall_trends/deaths_over_time.png,Deaths Over Time,Overall trends,..\p39_stage6_visualisation\charts\01_overall_trends\deaths_over_time.png,Key Visualisations,False,False
+charts/01_overall_trends/recoveries_over_time.png,Recoveries Over Time,Overall trends,..\p39_stage6_visualisation\charts\01_overall_trends\recoveries_over_time.png,Key Visualisations,False,False
+charts/02_state_comparisons/top10_confirmed.png,Top10 Confirmed,State comparisons,..\p39_stage6_visualisation\charts\02_state_comparisons\top10_confirmed.png,Key Visualisations,False,False
+charts/02_state_comparisons/top10_deaths.png,Top10 Deaths,State comparisons,..\p39_stage6_visualisation\charts\02_state_comparisons\top10_deaths.png,Key Visualisations,False,False
+charts/02_state_comparisons/new_confirmed_small_multiples.png,New Confirmed Small Multiples,State comparisons,..\p39_stage6_visualisation\charts\02_state_comparisons\new_confirmed_small_multiples.png,Key Visualisations,False,False
+charts/02_state_comparisons/new_deaths_small_multiples.png,New Deaths Small Multiples,State comparisons,..\p39_stage6_visualisation\charts\02_state_comparisons\new_deaths_small_multiples.png,Key Visualisations,False,False
+charts/02_state_comparisons/state_cfr_common_date.png,State Cfr Common Date,State comparisons,..\p39_stage6_visualisation\charts\02_state_comparisons\state_cfr_common_date.png,Key Visualisations,False,False
+charts/02_state_comparisons/new_confirmed_state_boxplot.png,New Confirmed State Boxplot,State comparisons,..\p39_stage6_visualisation\charts\02_state_comparisons\new_confirmed_state_boxplot.png,Key Visualisations,False,False
+charts/02_state_comparisons/new_deaths_state_boxplot.png,New Deaths State Boxplot,State comparisons,..\p39_stage6_visualisation\charts\02_state_comparisons\new_deaths_state_boxplot.png,Key Visualisations,False,False
+charts/03_testing/total_testing_volume_over_time.png,Total Testing Volume Over Time,Testing,..\p39_stage6_visualisation\charts\03_testing\total_testing_volume_over_time.png,Key Visualisations,False,False
+charts/03_testing/average_daily_testing_rate.png,Average Daily Testing Rate,Testing,..\p39_stage6_visualisation\charts\03_testing\average_daily_testing_rate.png,Key Visualisations,False,False
+charts/03_testing/testing_positivity_full_range.png,Testing Positivity Full Range,Testing,..\p39_stage6_visualisation\charts\03_testing\testing_positivity_full_range.png,Key Visualisations,False,False
+charts/03_testing/testing_positivity_in_range.png,Testing Positivity In Range,Testing,..\p39_stage6_visualisation\charts\03_testing\testing_positivity_in_range.png,Key Visualisations,False,False
+charts/03_testing/interval_positivity_over_time.png,Interval Positivity Over Time,Testing,..\p39_stage6_visualisation\charts\03_testing\interval_positivity_over_time.png,Key Visualisations,False,False
+charts/03_testing/testing_volume_vs_case_rate_scatter.png,Testing Volume Vs Case Rate Scatter,Testing,..\p39_stage6_visualisation\charts\03_testing\testing_volume_vs_case_rate_scatter.png,Key Visualisations,False,False
+charts/03_testing/interval_positivity_vs_case_rate_scatter.png,Interval Positivity Vs Case Rate Scatter,Testing,..\p39_stage6_visualisation\charts\03_testing\interval_positivity_vs_case_rate_scatter.png,Key Visualisations,False,False
+charts/03_testing/state_testing_intensity.png,State Testing Intensity,Testing,..\p39_stage6_visualisation\charts\03_testing\state_testing_intensity.png,Key Visualisations,False,False
+charts/03_testing/state_interval_positivity.png,State Interval Positivity,Testing,..\p39_stage6_visualisation\charts\03_testing\state_interval_positivity.png,Key Visualisations,False,False
+charts/04_vaccination/cumulative_vaccination_doses.png,Cumulative Vaccination Doses,Vaccination,..\p39_stage6_visualisation\charts\04_vaccination\cumulative_vaccination_doses.png,Key Visualisations,False,False
+charts/04_vaccination/india_first_vs_second_dose.png,India First Vs Second Dose,Vaccination,..\p39_stage6_visualisation\charts\04_vaccination\india_first_vs_second_dose.png,Key Visualisations,False,False
+charts/04_vaccination/state_cumulative_doses_common_date.png,State Cumulative Doses Common Date,Vaccination,..\p39_stage6_visualisation\charts\04_vaccination\state_cumulative_doses_common_date.png,Key Visualisations,False,False
+charts/04_vaccination/vaccination_interval_changes.png,Vaccination Interval Changes,Vaccination,..\p39_stage6_visualisation\charts\04_vaccination\vaccination_interval_changes.png,Key Visualisations,False,False
+charts/04_vaccination/vaccination_vs_following_cases.png,Vaccination Vs Following Cases,Vaccination,..\p39_stage6_visualisation\charts\04_vaccination\vaccination_vs_following_cases.png,Key Visualisations,False,False
+charts/05_distribution/daily_confirmed_histogram.png,Daily Confirmed Histogram,Distribution,..\p39_stage6_visualisation\charts\05_distribution\daily_confirmed_histogram.png,Key Visualisations,False,False
+charts/05_distribution/daily_deaths_histogram.png,Daily Deaths Histogram,Distribution,..\p39_stage6_visualisation\charts\05_distribution\daily_deaths_histogram.png,Key Visualisations,False,False
+charts/05_distribution/daily_recoveries_histogram.png,Daily Recoveries Histogram,Distribution,..\p39_stage6_visualisation\charts\05_distribution\daily_recoveries_histogram.png,Key Visualisations,False,False
+charts/05_distribution/testing_volume_histogram.png,Testing Volume Histogram,Distribution,..\p39_stage6_visualisation\charts\05_distribution\testing_volume_histogram.png,Key Visualisations,False,False
+charts/05_distribution/boxplot_new_confirmed.png,Boxplot New Confirmed,Distribution,..\p39_stage6_visualisation\charts\05_distribution\boxplot_new_confirmed.png,Key Visualisations,False,False
+charts/05_distribution/boxplot_new_deaths.png,Boxplot New Deaths,Distribution,..\p39_stage6_visualisation\charts\05_distribution\boxplot_new_deaths.png,Key Visualisations,False,False
+charts/05_distribution/boxplot_change_total_samples.png,Boxplot Change Total Samples,Distribution,..\p39_stage6_visualisation\charts\05_distribution\boxplot_change_total_samples.png,Key Visualisations,False,False
+charts/05_distribution/boxplot_interval_positivity_pct.png,Boxplot Interval Positivity Pct,Distribution,..\p39_stage6_visualisation\charts\05_distribution\boxplot_interval_positivity_pct.png,Key Visualisations,False,False
+charts/06_correlation/correlation_heatmap.png,Correlation Heatmap,Correlation,..\p39_stage6_visualisation\charts\06_correlation\correlation_heatmap.png,Key Visualisations,False,False
+charts/06_correlation/testing_volume_case_rate.png,Testing Volume Case Rate,Correlation,..\p39_stage6_visualisation\charts\06_correlation\testing_volume_case_rate.png,Key Visualisations,False,False
+charts/06_correlation/positivity_case_rate.png,Positivity Case Rate,Correlation,..\p39_stage6_visualisation\charts\06_correlation\positivity_case_rate.png,Key Visualisations,False,False
+charts/06_correlation/daily_cases_deaths.png,Daily Cases Deaths,Correlation,..\p39_stage6_visualisation\charts\06_correlation\daily_cases_deaths.png,Key Visualisations,False,False
+charts/06_correlation/daily_cases_recoveries.png,Daily Cases Recoveries,Correlation,..\p39_stage6_visualisation\charts\06_correlation\daily_cases_recoveries.png,Key Visualisations,False,False
+charts/06_correlation/state_correlation_comparison.png,State Correlation Comparison,Correlation,..\p39_stage6_visualisation\charts\06_correlation\state_correlation_comparison.png,Key Visualisations,False,False
+charts/07_growth/early_growth_fits_small_multiples.png,Early Growth Fits Small Multiples,Growth,..\p39_stage6_visualisation\charts\07_growth\early_growth_fits_small_multiples.png,Key Visualisations,False,False

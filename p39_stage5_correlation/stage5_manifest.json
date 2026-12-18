@@ -1,0 +1,132 @@
+{
+  "seed": 50539,
+  "bootstrap_or_permutation_resamples": 0,
+  "inputs": {
+    "cases": {
+      "path": "p39_stage1_final\\cases_cleaned.csv",
+      "bytes": 2052401,
+      "sha256": "3d8752b1fdb315284f0d1c98290cd465e30042af2a3af11f312e8a018421b7e5"
+    },
+    "testing": {
+      "path": "p39_stage1_final\\testing_cleaned.csv",
+      "bytes": 1558251,
+      "sha256": "5ea48703c910d2fd1eacd6a11d6ef08eaa6723bb7887457c573366706331ac01"
+    },
+    "vax": {
+      "path": "p39_stage1_final\\vaccination_cleaned.csv",
+      "bytes": 1452532,
+      "sha256": "32a9beaad240881c2e6a98273a3502b8810b80a59975ee69833eb2090cbeaf9d"
+    },
+    "data_dictionary": {
+      "path": "p39_stage1_final\\data_dictionary.json",
+      "bytes": 3621,
+      "sha256": "67fd2c249f61819deec06fffae0c291939b19e089ec0e3338013d22fdf2b0f67"
+    },
+    "stage1_report": {
+      "path": "p39_stage1_final\\profile_report.md",
+      "bytes": 3055,
+      "sha256": "d4ab70dd9dd760da54a708af44b77d40cecb353bec9c5b52f011e8911f96d151"
+    },
+    "daily": {
+      "path": "p39_stage2_analysis\\cases_daily_features.csv",
+      "bytes": 4281366,
+      "sha256": "8a9f61b8e9f9760a7ab0bd3b6d7d04d10c22b8d5e15a40769f15797b0a250a5d"
+    },
+    "test_join": {
+      "path": "p39_stage2_analysis\\testing_case_interval_comparison.csv",
+      "bytes": 3065605,
+      "sha256": "666849890ea0c69e5612e08e98156533796983b6271478c962195efa540ae9ca"
+    },
+    "stage2_report": {
+      "path": "p39_stage2_analysis\\stage2_report.md",
+      "bytes": 1040,
+      "sha256": "07f6c87133ea9015d9b523e707bfa9cf24ab99294e5092ca85b92ff487bbecef"
+    },
+    "stage2_log": {
+      "path": "p39_stage2_analysis\\stage2_analysis_log.json",
+      "bytes": 3390,
+      "sha256": "94824c080385733f68e2dc026c1c9c2d90216b1247711989e8de23c131f43f61"
+    },
+    "stage3_report": {
+      "path": "p39_stage3_distribution\\stage3_report.md",
+      "bytes": 1954,
+      "sha256": "4d39af90ca7031afaaffc201c9b589f5da7a515204665490bdd5d8a8cbcec4c6"
+    },
+    "stage3_inspection": {
+      "path": "p39_stage3_distribution\\stage3_input_inspection.md",
+      "bytes": 11762,
+      "sha256": "467da186b79ea1204ec71d2e522fca16de2c552daaf8ff83447bbfa533be27a8"
+    },
+    "stage3_quality": {
+      "path": "p39_stage3_distribution\\stage3_quality_checks.json",
+      "bytes": 970,
+      "sha256": "2cbf61ddda635860bc841e2565916be72193ca5501dbbad91562acc195f4e383"
+    },
+    "positivity": {
+      "path": "p39_stage3_distribution\\stage3_testing_positivity.csv",
+      "bytes": 3861709,
+      "sha256": "f8d10713374cbbc5f66dca30e530afc6f3b215ccc1e3b1dac3207b80343ec17b"
+    },
+    "stage4_report": {
+      "path": "p39_stage4_statistics\\stage4_report.md",
+      "bytes": 2337,
+      "sha256": "d9e34a7bb1f20aa69ea9e521cc803fb19f6e837a5dc52d9cdacd056311068d6a"
+    },
+    "stage4_quality": {
+      "path": "p39_stage4_statistics\\stage4_quality_checks.json",
+      "bytes": 2143,
+      "sha256": "6a344d2b853d052644a1f95162f8dcaf4068ecd1401b45aa671e027fa1ae5b35"
+    }
+  },
+  "outputs": {
+    "charts\\correlation_heatmap.png": {
+      "bytes": 55551,
+      "sha256": "abe50ab7bbbe2cb55044f27623062d54fc606ef21cb868e0599b2367aa134c09"
+    },
+    "charts\\interval_positivity_vs_case_rate_scatter.png": {
+      "bytes": 42463,
+      "sha256": "fe8cfaee6f3bb3a8bc5e729cc70c52d36cb7c99341a09a1d565c8ccdcfd9e6bd"
+    },
+    "charts\\state_testing_case_correlations.png": {
+      "bytes": 79182,
+      "sha256": "9d8f5b78e4fb821a40d29db6739c9f4f1fd07bf743b470bc66f33cc84067c47b"
+    },
+    "charts\\testing_volume_vs_case_rate_scatter.png": {
+      "bytes": 97299,
+      "sha256": "024f5105c468174292d82ab186f35aaeda99a999b8c6a59b8c88e3399dc53f0b"
+    },
+    "charts\\vaccination_lag7_scatter.png": {
+      "bytes": 82063,
+      "sha256": "cb0d279c443cc93902f91287169b0956395d948fb7e5c95a2b76a9711bfd5e9d"
+    },
+    "stage5_analysis.py": {
+      "bytes": 18232,
+      "sha256": "b2c04f83f890ab26acb426204440774297b1c9f95540dea5b3b2df6bd056f850"
+    },
+    "stage5_correlation_results.csv": {
+      "bytes": 5590,
+      "sha256": "609dd1af30e08da322e5a58d81af76282f6c6086bfa04066665f0e6dcb714530"
+    },
+    "stage5_lag_analysis.csv": {
+      "bytes": 550823,
+      "sha256": "e470acab14a677096036d14e108421c5dde80c80fe5236c1c384fe09ecdc0c2c"
+    },
+    "stage5_quality_checks.json": {
+      "bytes": 2247,
+      "sha256": "06d519106bbe2619382502babdebbefdf380134d72b29df11315f3445c27f58f"
+    },
+    "stage5_report.md": {
+      "bytes": 3144,
+      "sha256": "0d7b3cc3a577bfe530a6185c5a1d467f08db5f662d6100fdc01166c92ebed5df"
+    },
+    "stage5_state_correlations.csv": {
+      "bytes": 110749,
+      "sha256": "f1d6f7e9d019634bd7fcdaa0cc8f40e5abdaffa949ea81eb7dc91390ffdb350c"
+    },
+    "stage5_temporal_autocorrelation.csv": {
+      "bytes": 4162,
+      "sha256": "1e4e5ae189aa4c21db6fec86a3d41ccf12f787e4f379bde67eb97afdbdd3c2e9"
+    }
+  },
+  "rerun_warning": "Rerunning overwrites generated files inside p39_stage5_correlation only; prior stages and original sources are read-only. Manifest omits its own hash."
+}

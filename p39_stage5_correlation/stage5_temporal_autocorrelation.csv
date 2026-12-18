@@ -1,0 +1,72 @@
+series,state,n,lag1_autocorrelation
+daily_new_confirmed,Andaman and Nicobar Islands,503,0.9074830792631545
+daily_new_confirmed,Andhra Pradesh,517,0.9810309369298148
+daily_new_confirmed,Arunachal Pradesh,495,0.9037545464738856
+daily_new_confirmed,Assam,497,0.9332995171749453
+daily_new_confirmed,Bihar,504,0.9847756588997489
+daily_new_confirmed,Chandigarh,510,0.98246803350948
+daily_new_confirmed,Chhattisgarh,510,0.9782537631914705
+daily_new_confirmed,Delhi,527,0.9595147726133456
+daily_new_confirmed,Goa,503,0.976540662634165
+daily_new_confirmed,Gujarat,509,0.9975078422521332
+daily_new_confirmed,Haryana,525,0.9935799159918538
+daily_new_confirmed,Himachal Pradesh,508,0.9420585636091892
+daily_new_confirmed,Jammu and Kashmir,520,0.9802552561210383
+daily_new_confirmed,Jharkhand,497,0.9626456040981163
+daily_new_confirmed,Karnataka,520,0.9763140273535521
+daily_new_confirmed,Kerala,559,0.9678330782905198
+daily_new_confirmed,Ladakh,522,0.7813219902023558
+daily_new_confirmed,Lakshadweep,243,0.856410920655335
+daily_new_confirmed,Madhya Pradesh,506,0.9816920905785269
+daily_new_confirmed,Maharashtra,518,0.9840110480966365
+daily_new_confirmed,Manipur,505,0.9585685216206237
+daily_new_confirmed,Meghalaya,484,0.02182958434129152
+daily_new_confirmed,Mizoram,504,0.6072870860219023
+daily_new_confirmed,Nagaland,450,0.8170983767169934
+daily_new_confirmed,Odisha,513,0.9871987873875757
+daily_new_confirmed,Puducherry,511,0.9645401381693677
+daily_new_confirmed,Punjab,520,0.886921948721176
+daily_new_confirmed,Rajasthan,526,0.9917319460275194
+daily_new_confirmed,Sikkim,444,0.8289253243478203
+daily_new_confirmed,Tamil Nadu,522,0.9985859078513613
+daily_new_confirmed,Telangana,527,0.6720819926350241
+daily_new_confirmed,Tripura,491,0.8880708655156145
+daily_new_confirmed,Uttar Pradesh,525,0.9868049445466508
+daily_new_confirmed,Uttarakhand,514,0.9781537216111852
+daily_new_confirmed,West Bengal,511,0.9977604714930534
+testing_avg_daily_samples,Andaman and Nicobar Islands,452,0.8780800972569716
+testing_avg_daily_samples,Andhra Pradesh,487,0.9468084694614924
+testing_avg_daily_samples,Arunachal Pradesh,476,0.9275473692628282
+testing_avg_daily_samples,Assam,468,0.8716575145224293
+testing_avg_daily_samples,Bihar,485,0.9641198519561381
+testing_avg_daily_samples,Chandigarh,478,0.9297332399480476
+testing_avg_daily_samples,Chhattisgarh,481,0.9307302699699384
+testing_avg_daily_samples,Dadra and Nagar Haveli and Daman and Diu,152,0.18643082690054996
+testing_avg_daily_samples,Delhi,488,0.902666457752373
+testing_avg_daily_samples,Goa,482,0.9070967839856414
+testing_avg_daily_samples,Gujarat,486,0.9723474323238418
+testing_avg_daily_samples,Haryana,491,0.8508216033505122
+testing_avg_daily_samples,Himachal Pradesh,487,0.8471312693605635
+testing_avg_daily_samples,Jammu and Kashmir,488,0.9769418201366266
+testing_avg_daily_samples,Jharkhand,483,0.7371698512855684
+testing_avg_daily_samples,Karnataka,490,0.9646644885396987
+testing_avg_daily_samples,Kerala,496,0.940711905275896
+testing_avg_daily_samples,Ladakh,293,0.8121901496808305
+testing_avg_daily_samples,Lakshadweep,194,0.680780308593719
+testing_avg_daily_samples,Madhya Pradesh,489,0.9592900769400527
+testing_avg_daily_samples,Maharashtra,485,0.9731703763724366
+testing_avg_daily_samples,Manipur,405,0.6952791673187417
+testing_avg_daily_samples,Meghalaya,408,0.5449668927993351
+testing_avg_daily_samples,Mizoram,464,0.5995136754921477
+testing_avg_daily_samples,Nagaland,445,-0.3010067202759976
+testing_avg_daily_samples,Odisha,491,0.9851409790207296
+testing_avg_daily_samples,Puducherry,477,0.9480766571864105
+testing_avg_daily_samples,Punjab,490,0.9119663780700252
+testing_avg_daily_samples,Rajasthan,490,0.7981302042967523
+testing_avg_daily_samples,Sikkim,393,0.7451507968487958
+testing_avg_daily_samples,Tamil Nadu,490,0.9969107624609588
+testing_avg_daily_samples,Telangana,418,0.9268762096299635
+testing_avg_daily_samples,Tripura,446,0.912203938803129
+testing_avg_daily_samples,Uttar Pradesh,488,0.9849039127193818
+testing_avg_daily_samples,Uttarakhand,490,0.8935896085599943
+testing_avg_daily_samples,West Bengal,492,0.9819510049947103

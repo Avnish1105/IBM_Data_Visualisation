@@ -1,0 +1,63 @@
+{
+  "script": "p39_stage1_clean.py",
+  "source_files": {
+    "cases": {
+      "path": "covid_19_india.csv",
+      "bytes": 1005449,
+      "sha256": "bb67458c4405f6d27c2304798a3b5c5213630f0a9f9f32a9d819cd85d9a326f1"
+    },
+    "testing": {
+      "path": "StatewiseTestingDetails.csv",
+      "bytes": 622938,
+      "sha256": "8f7b4f3b995a43381569d892b0c911d4dd9de86a80b92bb71fb76e959316e090"
+    },
+    "vaccination": {
+      "path": "covid_vaccine_statewise.csv",
+      "bytes": 1108819,
+      "sha256": "c4b579204483cd4c75b79793ff4b16b9be1ee329c081cdbd40d9e4237737276d"
+    }
+  },
+  "outputs": {
+    "cases_cleaned.csv": {
+      "bytes": 2052401,
+      "sha256": "3d8752b1fdb315284f0d1c98290cd465e30042af2a3af11f312e8a018421b7e5"
+    },
+    "cases_cleaning_log.json": {
+      "bytes": 682,
+      "sha256": "c9d399758dd91ac5a5daa8faa88ccf13549fe70e062c735297f71379221ca5a1"
+    },
+    "data_dictionary.json": {
+      "bytes": 3621,
+      "sha256": "67fd2c249f61819deec06fffae0c291939b19e089ec0e3338013d22fdf2b0f67"
+    },
+    "p39_stage1_clean.py": {
+      "bytes": 13017,
+      "sha256": "f28ddd9689ac6488c724a73b816bd7102ba9feec03e32aadc796a79aaa384620"
+    },
+    "profile_report.md": {
+      "bytes": 3055,
+      "sha256": "d4ab70dd9dd760da54a708af44b77d40cecb353bec9c5b52f011e8911f96d151"
+    },
+    "quality_checks.json": {
+      "bytes": 4841,
+      "sha256": "a967a505c9b171931a74d8921ed0cafa4117f9f3280a3c5778e219716cde9b42"
+    },
+    "testing_cleaned.csv": {
+      "bytes": 1558251,
+      "sha256": "5ea48703c910d2fd1eacd6a11d6ef08eaa6723bb7887457c573366706331ac01"
+    },
+    "testing_cleaning_log.json": {
+      "bytes": 490,
+      "sha256": "1f9908ba7ba8638556bacd105e75cf16500da727030de27f77f172e63b10dd78"
+    },
+    "vaccination_cleaned.csv": {
+      "bytes": 1452532,
+      "sha256": "32a9beaad240881c2e6a98273a3502b8810b80a59975ee69833eb2090cbeaf9d"
+    },
+    "vaccination_cleaning_log.json": {
+      "bytes": 1187,
+      "sha256": "a6634c3b52db92827efa98e18c778baf2e7f22be292d29adc1460b26b43bf5c0"
+    }
+  },
+  "quality_checks_passed": true
+}

@@ -1,0 +1,2 @@
+research_question,H0,H1,test,sample_sizes,statistic,p_value,alpha,effect_size,confidence_interval,assumption_checks,interpretation
+Can the project compare wave-period means without established wave dates?,Not specified,Not specified,Not performed,N/A,,,0.05,,N/A,No defensible period groups exist in project materials.,No wave hypothesis test was run; do not infer a wave difference from arbitrary cut points.

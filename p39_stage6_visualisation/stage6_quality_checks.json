@@ -1,0 +1,562 @@
+{
+  "run_mode": "targeted",
+  "chart_count": 40,
+  "targeted_charts_regenerated": [
+    "boxplot_new_confirmed.png",
+    "boxplot_new_deaths.png",
+    "confirmed_7d_over_time.png",
+    "correlation_heatmap.png",
+    "daily_confirmed_histogram.png",
+    "daily_deaths_histogram.png",
+    "daily_recoveries_histogram.png",
+    "interval_positivity_vs_case_rate_scatter.png",
+    "positivity_case_rate.png",
+    "state_interval_positivity.png",
+    "state_testing_intensity.png",
+    "testing_volume_case_rate.png",
+    "testing_volume_vs_case_rate_scatter.png"
+  ],
+  "unaffected_chart_count": 27,
+  "validations": {
+    "input_row_counts_match": true,
+    "input_hashes_match_manifest": true,
+    "previous_stage_and_audit_hashes_unchanged": true,
+    "stage6_independent_audit_unchanged": true,
+    "original_csv_hashes_match_manifest": true,
+    "targeted_chart_regeneration_preserved_other_chart_hashes": true,
+    "national_rolling_average_correct": true,
+    "missing_rolling_windows_not_zero_filled": true,
+    "stage5_correlation_samples_and_coefficients_match": true,
+    "ranking_period_is_common_and_has_all_eligible_states": true,
+    "positivity_rankings_exclude_ambiguous_labels": true,
+    "case_distributions_exclude_special_ambiguous": true,
+    "catalogue_counts_match_calculated_plotted_rows": true,
+    "all_40_charts_and_catalogue_present": true,
+    "all_chart_images_open_and_resolution_ok": true
+  },
+  "rolling_average": {
+    "expected_2021_07_28": 37154.57142857143,
+    "actual_2021_07_28": 37154.57142857143,
+    "value_matches_expected": true,
+    "valid_7_day_windows": 553,
+    "mismatching_dates_before_on_strict_valid_windows": 71,
+    "legacy_default_sum_windows": 554,
+    "mismatching_dates_before_reproducing_legacy_default_sum": 72,
+    "invalid_windows_displayed_as_zero_before": 7,
+    "mismatching_dates_after": 0,
+    "invalid_windows_displayed_as_zero_after": 0,
+    "invalid_windows_nonmissing_after": 0
+  },
+  "testing_comparison_period": {
+    "start": "2020-05-06 00:00:00",
+    "end": "2020-08-08 00:00:00",
+    "eligible_states": 34,
+    "state_labels": [
+      "Andaman and Nicobar Islands",
+      "Andhra Pradesh",
+      "Arunachal Pradesh",
+      "Assam",
+      "Bihar",
+      "Chandigarh",
+      "Chhattisgarh",
+      "Delhi",
+      "Goa",
+      "Gujarat",
+      "Haryana",
+      "Himachal Pradesh",
+      "Jammu and Kashmir",
+      "Jharkhand",
+      "Karnataka",
+      "Kerala",
+      "Ladakh",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Manipur",
+      "Meghalaya",
+      "Mizoram",
+      "Nagaland",
+      "Odisha",
+      "Puducherry",
+      "Punjab",
+      "Rajasthan",
+      "Sikkim",
+      "Tamil Nadu",
+      "Telangana",
+      "Tripura",
+      "Uttar Pradesh",
+      "Uttarakhand",
+      "West Bengal"
+    ],
+    "testing_matched_rows": 3029,
+    "positivity_rows": 3015,
+    "testing_rows_per_state_min": 53,
+    "testing_rows_per_state_max": 95,
+    "positivity_rows_per_state_min": 53,
+    "positivity_rows_per_state_max": 95,
+    "excluded_ambiguous_special_labels": [
+      "Dadra and Nagar Haveli and Daman and Diu"
+    ],
+    "states_without_valid_positivity": [
+      "Lakshadweep"
+    ]
+  },
+  "correlation_checks": {
+    "testing_volume_vs_case_rate": {
+      "actual_n": 16066,
+      "stage5_n": 16066,
+      "pearson_actual": 0.5720956441313352,
+      "pearson_stage5": 0.5720956441313352,
+      "spearman_actual": 0.7855544808348878,
+      "spearman_stage5": 0.7855544808348875,
+      "n_matches": true,
+      "coefficients_match": true
+    },
+    "interval_positivity_vs_case_rate": {
+      "actual_n": 5259,
+      "stage5_n": 5259,
+      "pearson_actual": 0.07230309229354864,
+      "pearson_stage5": 0.0723030922935486,
+      "spearman_actual": 0.6935692106717343,
+      "spearman_stage5": 0.693569210671734,
+      "n_matches": true,
+      "coefficients_match": true
+    }
+  },
+  "case_distribution_counts": {
+    "new_confirmed": 17540,
+    "new_deaths": 17540,
+    "new_recoveries": 17540
+  },
+  "excluded_case_rows_from_all_label_population": 521,
+  "excluded_case_label_counts": {
+    "Bihar****": 1,
+    "Cases being reassigned to states": 59,
+    "Dadra and Nagar Haveli": 1,
+    "Dadra and Nagar Haveli and Daman and Diu": 459,
+    "Unassigned": 1
+  },
+  "positivity_display": {
+    "valid_values": 5456,
+    "in_range_values": 5448,
+    "out_of_range_values": 8,
+    "maximum_percent": 2450.0,
+    "out_of_range_retained_in_full_chart": true
+  },
+  "manifest_integrity": {
+    "inputs": 15,
+    "outputs_previous_manifest": 44,
+    "previous_hash_inventory": 82,
+    "original_csv_count": 3,
+    "stage6_independent_audit_files": 2
+  },
+  "catalogue_expected_counts": {
+    "charts/01_overall_trends/confirmed_over_time.png": 559,
+    "charts/01_overall_trends/confirmed_7d_over_time.png": 553,
+    "charts/01_overall_trends/deaths_over_time.png": 559,
+    "charts/01_overall_trends/recoveries_over_time.png": 559,
+    "charts/02_state_comparisons/top10_confirmed.png": 10,
+    "charts/02_state_comparisons/top10_deaths.png": 10,
+    "charts/02_state_comparisons/new_confirmed_small_multiples.png": 17540,
+    "charts/02_state_comparisons/new_deaths_small_multiples.png": 17540,
+    "charts/02_state_comparisons/state_cfr_common_date.png": 15,
+    "charts/02_state_comparisons/new_confirmed_state_boxplot.png": 17540,
+    "charts/02_state_comparisons/new_deaths_state_boxplot.png": 17540,
+    "charts/03_testing/total_testing_volume_over_time.png": 497,
+    "charts/03_testing/average_daily_testing_rate.png": 496,
+    "charts/03_testing/testing_positivity_full_range.png": 5456,
+    "charts/03_testing/testing_positivity_in_range.png": 5448,
+    "charts/03_testing/interval_positivity_over_time.png": 496,
+    "charts/03_testing/testing_volume_vs_case_rate_scatter.png": 16066,
+    "charts/03_testing/interval_positivity_vs_case_rate_scatter.png": 5259,
+    "charts/03_testing/state_testing_intensity.png": 34,
+    "charts/03_testing/state_interval_positivity.png": 34,
+    "charts/04_vaccination/cumulative_vaccination_doses.png": 425,
+    "charts/04_vaccination/india_first_vs_second_dose.png": 212,
+    "charts/04_vaccination/state_cumulative_doses_common_date.png": 20,
+    "charts/04_vaccination/vaccination_interval_changes.png": 213,
+    "charts/04_vaccination/vaccination_vs_following_cases.png": 6975,
+    "charts/05_distribution/daily_confirmed_histogram.png": 17540,
+    "charts/05_distribution/daily_deaths_histogram.png": 17540,
+    "charts/05_distribution/daily_recoveries_histogram.png": 17540,
+    "charts/05_distribution/testing_volume_histogram.png": 16299,
+    "charts/05_distribution/boxplot_new_confirmed.png": 17540,
+    "charts/05_distribution/boxplot_new_deaths.png": 17540,
+    "charts/05_distribution/boxplot_change_total_samples.png": 16299,
+    "charts/05_distribution/boxplot_interval_positivity_pct.png": 5456,
+    "charts/06_correlation/correlation_heatmap.png": 16066,
+    "charts/06_correlation/testing_volume_case_rate.png": 16066,
+    "charts/06_correlation/positivity_case_rate.png": 5259,
+    "charts/06_correlation/daily_cases_deaths.png": 17540,
+    "charts/06_correlation/daily_cases_recoveries.png": 17540,
+    "charts/06_correlation/state_correlation_comparison.png": 35,
+    "charts/07_growth/early_growth_fits_small_multiples.png": 490
+  },
+  "catalogue_counts_match_calculated_plotted_rows": true,
+  "image_checks": [
+    {
+      "file": "charts/01_overall_trends/confirmed_over_time.png",
+      "opens": true,
+      "width": 3569,
+      "height": 1468,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/01_overall_trends/confirmed_7d_over_time.png",
+      "opens": true,
+      "width": 3564,
+      "height": 1468,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/01_overall_trends/deaths_over_time.png",
+      "opens": true,
+      "width": 3569,
+      "height": 1468,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/01_overall_trends/recoveries_over_time.png",
+      "opens": true,
+      "width": 3569,
+      "height": 1468,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/02_state_comparisons/top10_confirmed.png",
+      "opens": true,
+      "width": 2967,
+      "height": 1767,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/02_state_comparisons/top10_deaths.png",
+      "opens": true,
+      "width": 2966,
+      "height": 1767,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/02_state_comparisons/new_confirmed_small_multiples.png",
+      "opens": true,
+      "width": 5370,
+      "height": 4854,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/02_state_comparisons/new_deaths_small_multiples.png",
+      "opens": true,
+      "width": 5371,
+      "height": 4854,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/02_state_comparisons/state_cfr_common_date.png",
+      "opens": true,
+      "width": 2966,
+      "height": 1768,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/02_state_comparisons/new_confirmed_state_boxplot.png",
+      "opens": true,
+      "width": 5068,
+      "height": 2054,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/02_state_comparisons/new_deaths_state_boxplot.png",
+      "opens": true,
+      "width": 5069,
+      "height": 2054,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/03_testing/total_testing_volume_over_time.png",
+      "opens": true,
+      "width": 3566,
+      "height": 1468,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/03_testing/average_daily_testing_rate.png",
+      "opens": true,
+      "width": 3567,
+      "height": 1467,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/03_testing/testing_positivity_full_range.png",
+      "opens": true,
+      "width": 2669,
+      "height": 1468,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/03_testing/testing_positivity_in_range.png",
+      "opens": true,
+      "width": 2669,
+      "height": 1467,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/03_testing/interval_positivity_over_time.png",
+      "opens": true,
+      "width": 3567,
+      "height": 1467,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/03_testing/testing_volume_vs_case_rate_scatter.png",
+      "opens": true,
+      "width": 2218,
+      "height": 1618,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/03_testing/interval_positivity_vs_case_rate_scatter.png",
+      "opens": true,
+      "width": 2214,
+      "height": 1618,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/03_testing/state_testing_intensity.png",
+      "opens": true,
+      "width": 2966,
+      "height": 2667,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/03_testing/state_interval_positivity.png",
+      "opens": true,
+      "width": 2966,
+      "height": 2667,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/04_vaccination/cumulative_vaccination_doses.png",
+      "opens": true,
+      "width": 3569,
+      "height": 1467,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/04_vaccination/india_first_vs_second_dose.png",
+      "opens": true,
+      "width": 3570,
+      "height": 1467,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/04_vaccination/state_cumulative_doses_common_date.png",
+      "opens": true,
+      "width": 2967,
+      "height": 2068,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/04_vaccination/vaccination_interval_changes.png",
+      "opens": true,
+      "width": 3568,
+      "height": 1467,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/04_vaccination/vaccination_vs_following_cases.png",
+      "opens": true,
+      "width": 2219,
+      "height": 1617,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/05_distribution/daily_confirmed_histogram.png",
+      "opens": true,
+      "width": 2362,
+      "height": 1468,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/05_distribution/daily_deaths_histogram.png",
+      "opens": true,
+      "width": 2369,
+      "height": 1468,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/05_distribution/daily_recoveries_histogram.png",
+      "opens": true,
+      "width": 2366,
+      "height": 1468,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/05_distribution/testing_volume_histogram.png",
+      "opens": true,
+      "width": 2369,
+      "height": 1468,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/05_distribution/boxplot_new_confirmed.png",
+      "opens": true,
+      "width": 2060,
+      "height": 1168,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/05_distribution/boxplot_new_deaths.png",
+      "opens": true,
+      "width": 2070,
+      "height": 1168,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/05_distribution/boxplot_change_total_samples.png",
+      "opens": true,
+      "width": 2070,
+      "height": 1168,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/05_distribution/boxplot_interval_positivity_pct.png",
+      "opens": true,
+      "width": 2061,
+      "height": 1168,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/06_correlation/correlation_heatmap.png",
+      "opens": true,
+      "width": 2084,
+      "height": 1708,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/06_correlation/testing_volume_case_rate.png",
+      "opens": true,
+      "width": 2218,
+      "height": 1618,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/06_correlation/positivity_case_rate.png",
+      "opens": true,
+      "width": 2214,
+      "height": 1618,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/06_correlation/daily_cases_deaths.png",
+      "opens": true,
+      "width": 2063,
+      "height": 1468,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/06_correlation/daily_cases_recoveries.png",
+      "opens": true,
+      "width": 2065,
+      "height": 1468,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/06_correlation/state_correlation_comparison.png",
+      "opens": true,
+      "width": 2966,
+      "height": 2069,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    },
+    {
+      "file": "charts/07_growth/early_growth_fits_small_multiples.png",
+      "opens": true,
+      "width": 5373,
+      "height": 5906,
+      "format": "PNG",
+      "resolution_ok": true,
+      "nonempty": true
+    }
+  ],
+  "duplicate_chart_hashes": 0,
+  "unmatched_test_case_intervals": 117,
+  "negative_case_revision_rows_preserved": 51,
+  "negative_testing_revisions_preserved": 52,
+  "negative_vaccination_lag_rows_included": 52
+}

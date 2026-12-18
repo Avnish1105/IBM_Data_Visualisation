@@ -1,0 +1,88 @@
+{
+  "seed": 42039,
+  "inputs": {
+    "cases": {
+      "path": "p39_stage1_final\\cases_cleaned.csv",
+      "bytes": 2052401,
+      "sha256": "3d8752b1fdb315284f0d1c98290cd465e30042af2a3af11f312e8a018421b7e5"
+    },
+    "testing": {
+      "path": "p39_stage1_final\\testing_cleaned.csv",
+      "bytes": 1558251,
+      "sha256": "5ea48703c910d2fd1eacd6a11d6ef08eaa6723bb7887457c573366706331ac01"
+    },
+    "vaccination": {
+      "path": "p39_stage1_final\\vaccination_cleaned.csv",
+      "bytes": 1452532,
+      "sha256": "32a9beaad240881c2e6a98273a3502b8810b80a59975ee69833eb2090cbeaf9d"
+    },
+    "daily": {
+      "path": "p39_stage2_analysis\\cases_daily_features.csv",
+      "bytes": 4281366,
+      "sha256": "8a9f61b8e9f9760a7ab0bd3b6d7d04d10c22b8d5e15a40769f15797b0a250a5d"
+    },
+    "monthly": {
+      "path": "p39_stage2_analysis\\cases_monthly_state_summary.csv",
+      "bytes": 24718,
+      "sha256": "67ff3883fce3df906087eb836da625bcc6a2b1bbd8902f27e43f4fca9f0fae3b"
+    },
+    "cfr": {
+      "path": "p39_stage2_analysis\\cases_state_date_cumulative_cfr.csv",
+      "bytes": 4272328,
+      "sha256": "9ce7dfac76dc5651bb696c359a5b28b640286e134add594f7aa692e3d5900b67"
+    },
+    "test_join": {
+      "path": "p39_stage2_analysis\\testing_case_interval_comparison.csv",
+      "bytes": 3065605,
+      "sha256": "666849890ea0c69e5612e08e98156533796983b6271478c962195efa540ae9ca"
+    },
+    "positivity": {
+      "path": "p39_stage3_distribution\\stage3_testing_positivity.csv",
+      "bytes": 3861709,
+      "sha256": "f8d10713374cbbc5f66dca30e530afc6f3b215ccc1e3b1dac3207b80343ec17b"
+    }
+  },
+  "outputs": {
+    "charts\\sampling_means_n30.png": {
+      "bytes": 25016,
+      "sha256": "e208a6098d965a2ae32868039a20ad4e106278723db3b9b4f827f91363df38c9"
+    },
+    "charts\\sampling_means_n300.png": {
+      "bytes": 29462,
+      "sha256": "ca087a198fd866364effcd5a36270466432ba9d4240cac2297fe3a068b438f2b"
+    },
+    "stage4_analysis.py": {
+      "bytes": 14676,
+      "sha256": "ae9db640c1de9fcff9c8a9d986b9dd6677743016f8b0f4e2c64f4972e320b77e"
+    },
+    "stage4_confidence_intervals.csv": {
+      "bytes": 1203,
+      "sha256": "f616ef22517c02952dcc5fb396869c3d8940250eb548e5171b25a5f2fd982f13"
+    },
+    "stage4_descriptive_statistics.csv": {
+      "bytes": 214140,
+      "sha256": "48693d82ac18f94d935d97bbd264fc24ca45c591b75b5d9c51afe1e4fd1bd23f"
+    },
+    "stage4_growth_analysis.csv": {
+      "bytes": 10156,
+      "sha256": "1896a8e624d39a023595c3124d27a539522b217d7ba1e57c00cef0b5a8733a13"
+    },
+    "stage4_hypothesis_tests.csv": {
+      "bytes": 412,
+      "sha256": "3550876be1e020ec2adc2757438889e6f02e9c97eeb951d1a3d3f830441a72aa"
+    },
+    "stage4_quality_checks.json": {
+      "bytes": 2143,
+      "sha256": "6a344d2b853d052644a1f95162f8dcaf4068ecd1401b45aa671e027fa1ae5b35"
+    },
+    "stage4_report.md": {
+      "bytes": 2337,
+      "sha256": "d9e34a7bb1f20aa69ea9e521cc803fb19f6e837a5dc52d9cdacd056311068d6a"
+    },
+    "stage4_sampling_results.csv": {
+      "bytes": 926108,
+      "sha256": "d4126e85b4a57f887c7720bab5c44ec83079c6a92ed3b7f92d456f8a81a4426b"
+    }
+  },
+  "rerun_warning": "Rerunning overwrites generated files inside p39_stage4_statistics only. Stage 1-3 and original inputs are read-only. Manifest intentionally does not hash itself."
+}

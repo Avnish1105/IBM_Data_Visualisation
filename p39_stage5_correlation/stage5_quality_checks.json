@@ -1,0 +1,44 @@
+{
+  "input_rows": {
+    "cases": 18110,
+    "testing": 16335,
+    "vaccination": 7845
+  },
+  "input_hashes": {
+    "cases": "3d8752b1fdb315284f0d1c98290cd465e30042af2a3af11f312e8a018421b7e5",
+    "testing": "5ea48703c910d2fd1eacd6a11d6ef08eaa6723bb7887457c573366706331ac01",
+    "vax": "32a9beaad240881c2e6a98273a3502b8810b80a59975ee69833eb2090cbeaf9d",
+    "data_dictionary": "67fd2c249f61819deec06fffae0c291939b19e089ec0e3338013d22fdf2b0f67",
+    "stage1_report": "d4ab70dd9dd760da54a708af44b77d40cecb353bec9c5b52f011e8911f96d151",
+    "daily": "8a9f61b8e9f9760a7ab0bd3b6d7d04d10c22b8d5e15a40769f15797b0a250a5d",
+    "test_join": "666849890ea0c69e5612e08e98156533796983b6271478c962195efa540ae9ca",
+    "stage2_report": "07f6c87133ea9015d9b523e707bfa9cf24ab99294e5092ca85b92ff487bbecef",
+    "stage2_log": "94824c080385733f68e2dc026c1c9c2d90216b1247711989e8de23c131f43f61",
+    "stage3_report": "4d39af90ca7031afaaffc201c9b589f5da7a515204665490bdd5d8a8cbcec4c6",
+    "stage3_inspection": "467da186b79ea1204ec71d2e522fca16de2c552daaf8ff83447bbfa533be27a8",
+    "stage3_quality": "2cbf61ddda635860bc841e2565916be72193ca5501dbbad91562acc195f4e383",
+    "positivity": "f8d10713374cbbc5f66dca30e530afc6f3b215ccc1e3b1dac3207b80343ec17b",
+    "stage4_report": "d9e34a7bb1f20aa69ea9e521cc803fb19f6e837a5dc52d9cdacd056311068d6a",
+    "stage4_quality": "6a344d2b853d052644a1f95162f8dcaf4068ecd1401b45aa671e027fa1ae5b35"
+  },
+  "matched_test_case_intervals": 16218,
+  "test_case_join_exact_keys": true,
+  "duplicate_state_interval_keys": 0,
+  "negative_revision_rows_retained": {
+    "case_rows": 51,
+    "testing_rows": 52
+  },
+  "positivity_valid_observations": 5456,
+  "lag_rows": 6975,
+  "lag_negative_revision_rows_preserved": 52,
+  "correlation_rows": 14,
+  "state_correlation_rows": 350,
+  "autocorrelation_rows": 71,
+  "correlation_coefficients_finite_when_estimable": true,
+  "p_values_at_numeric_floor": 11,
+  "bh_adjustments_present": true,
+  "future_leakage_guard": "vaccination interval ends before subsequent case outcome window; starts at end+1 day",
+  "unmatched_intervals_retained_in_upstream_stage2": 117,
+  "unmatched_intervals_excluded_from_correlations": 117,
+  "missing_values_imputed": 0
+}

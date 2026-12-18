@@ -1,0 +1,20 @@
+{
+  "stage1_rows_preserved_in_source_read": {
+    "cases": 18110,
+    "testing": 16335,
+    "vaccination": 7845
+  },
+  "case_calendar_rows": 18152,
+  "monthly_rows": 633,
+  "testing_interval_expected": 16335,
+  "join_matched_plus_unmatched_equals_total": true,
+  "duplicate_join_keys_absent": true,
+  "negative_case_revisions_retained": 51,
+  "negative_testing_revisions_retained": 52,
+  "cfr_no_zero_denominator": true,
+  "stage1_input_sha256": {
+    "cases": "3d8752b1fdb315284f0d1c98290cd465e30042af2a3af11f312e8a018421b7e5",
+    "testing": "5ea48703c910d2fd1eacd6a11d6ef08eaa6723bb7887457c573366706331ac01",
+    "vaccination": "32a9beaad240881c2e6a98273a3502b8810b80a59975ee69833eb2090cbeaf9d"
+  }
+}

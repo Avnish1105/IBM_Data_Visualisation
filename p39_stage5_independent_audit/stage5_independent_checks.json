@@ -1,0 +1,166 @@
+{
+  "overall_verdict": "CONDITIONAL PASS",
+  "checks": [
+    {
+      "audit_area": "1. Input/output manifest",
+      "status": "PASS",
+      "independent_result": {
+        "files_checked": 27,
+        "mismatches": []
+      },
+      "expected_result": "15 inputs and 12 outputs match manifest size and SHA-256",
+      "difference": null,
+      "severity": "Info",
+      "correction_necessary": "No"
+    },
+    {
+      "audit_area": "2Ã¢â‚¬â€œ4. Five pooled relationships",
+      "status": "PASS",
+      "independent_result": {
+        "recalculated_rows": 14,
+        "mismatches": [],
+        "n": {}
+      },
+      "expected_result": "Pearson/Spearman, p-values, n, Fisher intervals independently reproduce",
+      "difference": null,
+      "severity": "Info",
+      "correction_necessary": "No"
+    },
+    {
+      "audit_area": "5. All state-level correlations",
+      "status": "PASS",
+      "independent_result": {
+        "expected_rows": 350,
+        "output_rows": 350,
+        "mismatches": [],
+        "independently_recomputed_coefficients_p_values_sample_sizes_and_fisher_intervals": true
+      },
+      "expected_result": "350 state-method rows independently reproduce",
+      "difference": null,
+      "severity": "Info",
+      "correction_necessary": "No"
+    },
+    {
+      "audit_area": "5. Exact interval keys and missing/unmatched observations",
+      "status": "PASS",
+      "independent_result": {
+        "matched": 16218,
+        "unmatched_retained_upstream": 117,
+        "duplicate_matched_keys": 0,
+        "positivity_missing_after_join": 10828
+      },
+      "expected_result": "Exact state/start/end; no duplicate joins; missing and unmatched retained",
+      "difference": null,
+      "severity": "High",
+      "correction_necessary": "No"
+    },
+    {
+      "audit_area": "6. Vaccination lag direction and 7-day outcome",
+      "status": "PASS",
+      "independent_result": {
+        "reconstructed_pairs": 6975,
+        "output_pairs": 6975,
+        "differences": [],
+        "outcome_start_not_after_vax_end": 0,
+        "negative_revision_pairs": 52
+      },
+      "expected_result": "Vaccine interval ends before seven following dates; full 7 daily values; no future leakage",
+      "difference": null,
+      "severity": "Info",
+      "correction_necessary": "No"
+    },
+    {
+      "audit_area": "7. Lag-1 autocorrelation",
+      "status": "PASS",
+      "independent_result": {
+        "series_state_rows": 71,
+        "mismatches": [],
+        "median_by_series": {
+          "daily_new_confirmed": 0.9678330782905198,
+          "testing_avg_daily_samples": 0.9120851584365771
+        }
+      },
+      "expected_result": "Autocorrelation recalculated from sorted observations",
+      "difference": null,
+      "severity": "Medium",
+      "correction_necessary": "No"
+    },
+    {
+      "audit_area": "8Ã¢â‚¬â€œ10. Interpretation, wave boundaries, causal claims",
+      "status": "PASS",
+      "independent_result": {
+        "autocorrelation_caveat": true,
+        "aggregate_limitation": true,
+        "correlation_not_causation": true,
+        "wave_boundary_caveat": true,
+        "causal_claims_absent": true
+      },
+      "expected_result": "State limitations; no waves invented; no causal claims",
+      "difference": null,
+      "severity": "Medium",
+      "correction_necessary": "No"
+    },
+    {
+      "audit_area": "9. P-values and Fisher CIs caveat",
+      "status": "PASS",
+      "independent_result": {
+        "report_cautions_naive_p_and_ci": true,
+        "fisher_ci_rows": 14,
+        "minimum_float_floor_rows": 11
+      },
+      "expected_result": "Nominal inferential metrics clearly cautioned; numerical floor disclosed",
+      "difference": null,
+      "severity": "Medium",
+      "correction_necessary": "No"
+    },
+    {
+      "audit_area": "11. Automated quality checks",
+      "status": "PARTIAL",
+      "independent_result": {
+        "keys": [
+          "input_rows",
+          "input_hashes",
+          "matched_test_case_intervals",
+          "test_case_join_exact_keys",
+          "duplicate_state_interval_keys",
+          "negative_revision_rows_retained",
+          "positivity_valid_observations",
+          "lag_rows",
+          "lag_negative_revision_rows_preserved",
+          "correlation_rows",
+          "state_correlation_rows",
+          "autocorrelation_rows",
+          "correlation_coefficients_finite_when_estimable",
+          "p_values_at_numeric_floor",
+          "bh_adjustments_present",
+          "future_leakage_guard",
+          "unmatched_intervals_retained_in_upstream_stage2",
+          "unmatched_intervals_excluded_from_correlations",
+          "missing_values_imputed"
+        ],
+        "contains_actual_counts": true,
+        "exact_correlations_recomputed_in_quality_checks": false,
+        "p_and_ci_recomputed_in_quality_checks": false,
+        "unmatched_preservation_asserted": false
+      },
+      "expected_result": "Quality checks should validate correlation formulas, matching, and statistical outputs rather than mostly record metadata",
+      "difference": null,
+      "severity": "Medium",
+      "correction_necessary": "Yes"
+    }
+  ],
+  "independent_counts": {
+    "pooled_recalculated": 14,
+    "state_correlations_recalculated": 350,
+    "matched_intervals": 16218,
+    "unmatched_intervals": 117,
+    "lagged_rows": 6975,
+    "acf_rows_recalculated": 71,
+    "hash_mismatches": [],
+    "state_correlation_mismatches": 0
+  },
+  "status_counts": {
+    "PASS": 8,
+    "PARTIAL": 1
+  }
+}

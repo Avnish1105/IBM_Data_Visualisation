@@ -1,0 +1,349 @@
+{
+  "inputs": {
+    "cases": {
+      "path": "p39_stage1_final\\cases_cleaned.csv",
+      "bytes": 2052401,
+      "sha256": "3d8752b1fdb315284f0d1c98290cd465e30042af2a3af11f312e8a018421b7e5"
+    },
+    "testing": {
+      "path": "p39_stage1_final\\testing_cleaned.csv",
+      "bytes": 1558251,
+      "sha256": "5ea48703c910d2fd1eacd6a11d6ef08eaa6723bb7887457c573366706331ac01"
+    },
+    "vaccination": {
+      "path": "p39_stage1_final\\vaccination_cleaned.csv",
+      "bytes": 1452532,
+      "sha256": "32a9beaad240881c2e6a98273a3502b8810b80a59975ee69833eb2090cbeaf9d"
+    },
+    "daily": {
+      "path": "p39_stage2_analysis\\cases_daily_features.csv",
+      "bytes": 4281366,
+      "sha256": "8a9f61b8e9f9760a7ab0bd3b6d7d04d10c22b8d5e15a40769f15797b0a250a5d"
+    },
+    "latest": {
+      "path": "p39_stage2_analysis\\cases_latest_by_area.csv",
+      "bytes": 10879,
+      "sha256": "b8242719b5d09cc3747237e6ac4fcd927575884b40af8f87422f3550f693cce0"
+    },
+    "cfr": {
+      "path": "p39_stage2_analysis\\cases_state_date_cumulative_cfr.csv",
+      "bytes": 4272328,
+      "sha256": "9ce7dfac76dc5651bb696c359a5b28b640286e134add594f7aa692e3d5900b67"
+    },
+    "test_compare": {
+      "path": "p39_stage2_analysis\\testing_case_interval_comparison.csv",
+      "bytes": 3065605,
+      "sha256": "666849890ea0c69e5612e08e98156533796983b6271478c962195efa540ae9ca"
+    },
+    "vax_reference": {
+      "path": "p39_stage2_analysis\\vaccination_analysis_reference.csv",
+      "bytes": 1774261,
+      "sha256": "010c60507d9197bdff8b1a3a1faf4b5172cb8f4ef1a1d6bfb980ba13dc4e0ee5"
+    },
+    "positivity": {
+      "path": "p39_stage3_distribution\\stage3_testing_positivity.csv",
+      "bytes": 3861709,
+      "sha256": "f8d10713374cbbc5f66dca30e530afc6f3b215ccc1e3b1dac3207b80343ec17b"
+    },
+    "outliers": {
+      "path": "p39_stage3_distribution\\stage3_outlier_summary.csv",
+      "bytes": 6232490,
+      "sha256": "7b734c43a990941eb789799aee4b5d1154f56ea8e77f28e42028295b03779def"
+    },
+    "correlations": {
+      "path": "p39_stage5_correlation\\stage5_correlation_results.csv",
+      "bytes": 5590,
+      "sha256": "609dd1af30e08da322e5a58d81af76282f6c6086bfa04066665f0e6dcb714530"
+    },
+    "state_corr": {
+      "path": "p39_stage5_correlation\\stage5_state_correlations.csv",
+      "bytes": 110749,
+      "sha256": "f1d6f7e9d019634bd7fcdaa0cc8f40e5abdaffa949ea81eb7dc91390ffdb350c"
+    },
+    "lag": {
+      "path": "p39_stage5_correlation\\stage5_lag_analysis.csv",
+      "bytes": 550823,
+      "sha256": "e470acab14a677096036d14e108421c5dde80c80fe5236c1c384fe09ecdc0c2c"
+    },
+    "acf": {
+      "path": "p39_stage5_correlation\\stage5_temporal_autocorrelation.csv",
+      "bytes": 4162,
+      "sha256": "1e4e5ae189aa4c21db6fec86a3d41ccf12f787e4f379bde67eb97afdbdd3c2e9"
+    },
+    "growth": {
+      "path": "p39_stage4_statistics\\stage4_growth_analysis.csv",
+      "bytes": 10156,
+      "sha256": "1896a8e624d39a023595c3124d27a539522b217d7ba1e57c00cef0b5a8733a13"
+    }
+  },
+  "previous_stage_folder_hashes": {
+    "file_count": 82,
+    "hashes": {
+      "p39_stage1_final\\cases_cleaned.csv": "3d8752b1fdb315284f0d1c98290cd465e30042af2a3af11f312e8a018421b7e5",
+      "p39_stage1_final\\cases_cleaning_log.json": "c9d399758dd91ac5a5daa8faa88ccf13549fe70e062c735297f71379221ca5a1",
+      "p39_stage1_final\\data_dictionary.json": "67fd2c249f61819deec06fffae0c291939b19e089ec0e3338013d22fdf2b0f67",
+      "p39_stage1_final\\p39_stage1_clean.py": "f28ddd9689ac6488c724a73b816bd7102ba9feec03e32aadc796a79aaa384620",
+      "p39_stage1_final\\profile_report.md": "d4ab70dd9dd760da54a708af44b77d40cecb353bec9c5b52f011e8911f96d151",
+      "p39_stage1_final\\quality_checks.json": "a967a505c9b171931a74d8921ed0cafa4117f9f3280a3c5778e219716cde9b42",
+      "p39_stage1_final\\run_manifest.json": "106e22993ff51b4d5d4799d8b28f33a958a0d113e6ba62289f99a8008883af81",
+      "p39_stage1_final\\testing_cleaned.csv": "5ea48703c910d2fd1eacd6a11d6ef08eaa6723bb7887457c573366706331ac01",
+      "p39_stage1_final\\testing_cleaning_log.json": "1f9908ba7ba8638556bacd105e75cf16500da727030de27f77f172e63b10dd78",
+      "p39_stage1_final\\vaccination_cleaned.csv": "32a9beaad240881c2e6a98273a3502b8810b80a59975ee69833eb2090cbeaf9d",
+      "p39_stage1_final\\vaccination_cleaning_log.json": "a6634c3b52db92827efa98e18c778baf2e7f22be292d29adc1460b26b43bf5c0",
+      "p39_stage2_analysis\\cases_daily_features.csv": "8a9f61b8e9f9760a7ab0bd3b6d7d04d10c22b8d5e15a40769f15797b0a250a5d",
+      "p39_stage2_analysis\\cases_latest_by_area.csv": "b8242719b5d09cc3747237e6ac4fcd927575884b40af8f87422f3550f693cce0",
+      "p39_stage2_analysis\\cases_monthly_state_summary.csv": "67ff3883fce3df906087eb836da625bcc6a2b1bbd8902f27e43f4fca9f0fae3b",
+      "p39_stage2_analysis\\cases_state_date_cumulative_cfr.csv": "9ce7dfac76dc5651bb696c359a5b28b640286e134add594f7aa692e3d5900b67",
+      "p39_stage2_analysis\\input_inspection.md": "0491524557b55abaf2b6f50facfaf06770c6ca40422fdb648c521408569c9195",
+      "p39_stage2_analysis\\stage2_analysis.py": "61bda9e4ff257ee514a078a5b2fa6c61bd2bc31206f249d4de2e31131efc5d39",
+      "p39_stage2_analysis\\stage2_analysis_log.json": "94824c080385733f68e2dc026c1c9c2d90216b1247711989e8de23c131f43f61",
+      "p39_stage2_analysis\\stage2_manifest.json": "08dd0e57c782c2b68f7966ed327b754386b0d1ff6971825d4b43c175b39c0179",
+      "p39_stage2_analysis\\stage2_quality_checks.json": "9580e2312933962a03f531f91737dced0f700faef36e0f3d3250fde4ac3b081e",
+      "p39_stage2_analysis\\stage2_report.md": "07f6c87133ea9015d9b523e707bfa9cf24ab99294e5092ca85b92ff487bbecef",
+      "p39_stage2_analysis\\testing_case_interval_comparison.csv": "666849890ea0c69e5612e08e98156533796983b6271478c962195efa540ae9ca",
+      "p39_stage2_analysis\\vaccination_analysis_reference.csv": "010c60507d9197bdff8b1a3a1faf4b5172cb8f4ef1a1d6bfb980ba13dc4e0ee5",
+      "p39_stage3_distribution\\stage3_analysis.py": "4efdefc76708f18d3f7b1ae796f18b97382d79234cd61b44a9d51a0c7bcb7368",
+      "p39_stage3_distribution\\stage3_categorical_summary.csv": "f7e8a3382b3f7dfddd173d4c2cbb6f573abba864ff4b3424700eeef15b08152d",
+      "p39_stage3_distribution\\stage3_input_inspection.md": "467da186b79ea1204ec71d2e522fca16de2c552daaf8ff83447bbfa533be27a8",
+      "p39_stage3_distribution\\stage3_manifest.json": "1c51b20bfec0de5136c23853d76575158c7b29cb2086d8c467d5a83e59495943",
+      "p39_stage3_distribution\\stage3_missingness_summary.csv": "2dca017ec9278c6e9f174483eee9ff5153decb5f64c264537254fb9842b98084",
+      "p39_stage3_distribution\\stage3_numeric_summary.csv": "bf29c2f3ae3620efe680a0b12c9124f6374a2e49b4dd912bc56c4785ab2be7f5",
+      "p39_stage3_distribution\\stage3_outlier_summary.csv": "7b734c43a990941eb789799aee4b5d1154f56ea8e77f28e42028295b03779def",
+      "p39_stage3_distribution\\stage3_quality_checks.json": "2cbf61ddda635860bc841e2565916be72193ca5501dbbad91562acc195f4e383",
+      "p39_stage3_distribution\\stage3_report.md": "4d39af90ca7031afaaffc201c9b589f5da7a515204665490bdd5d8a8cbcec4c6",
+      "p39_stage3_distribution\\stage3_testing_positivity.csv": "f8d10713374cbbc5f66dca30e530afc6f3b215ccc1e3b1dac3207b80343ec17b",
+      "p39_stage3_distribution\\charts\\case_daily_new_confirmed_box.png": "bc14b62cda84ad3f229d39bd48d6369897b3b0e1f920b67fdf892be307efc1d1",
+      "p39_stage3_distribution\\charts\\case_daily_new_confirmed_hist.png": "3f0a458770d8a3d43149f355a7befd97b4b69c44f3b1fdb17e5aef33592c70a0",
+      "p39_stage3_distribution\\charts\\case_daily_new_deaths_box.png": "c53e6e788eea04a08e1f454f39c75087109e5074be78eefd7a57eb79b5085b03",
+      "p39_stage3_distribution\\charts\\case_daily_new_deaths_hist.png": "1b5630b34d1f1d1259816f099be162d181c7b220aba91db93551f5fb9e8e0b23",
+      "p39_stage3_distribution\\charts\\case_daily_new_recoveries_box.png": "fc50e5e85d4aff11bb8cec1687907e87fc2d9e0ee31b288e4b778687ece119e4",
+      "p39_stage3_distribution\\charts\\case_daily_new_recoveries_hist.png": "ddb222eb4112159d824cc36bcdb284fa8b3bb841b14e799dba413e6a93729969",
+      "p39_stage3_distribution\\charts\\cfr_cfr_percent_box.png": "d4b48295aa70c5fa3c10c2a1f6f56d28635cdbe199b07408cbc23ead524ace6f",
+      "p39_stage3_distribution\\charts\\cfr_cfr_percent_hist.png": "352192780a338f00fd2acc0b0f52404564d3df82b9a8a1bf198dd26553237ae8",
+      "p39_stage3_distribution\\charts\\new_confirmed_by_month_boxplot.png": "20d18f401f908d40ed9ea4f777e0f9d300b0aeb20f20e36cc1d470a357fdf175",
+      "p39_stage3_distribution\\charts\\new_confirmed_by_state_boxplot.png": "4f87aa12c3b8d3ec3e7ec1231ec7e3285d6226b842e1bfbac58cf3bbd7eb37cb",
+      "p39_stage3_distribution\\charts\\positivity_interval_positivity_pct_box.png": "e21c067241bf0b808b96e98a41456076c228df1b929f7c7ac046c4aaf0e0fc93",
+      "p39_stage3_distribution\\charts\\positivity_interval_positivity_pct_hist.png": "47c2aa230745c9e044574030a86816e18675bbbc5faff2a9c862dbbf861e8035",
+      "p39_stage3_distribution\\charts\\testing_change_positive_box.png": "6b2c997cb1ef439597b7e7f27b2211ac02c688f1ddab61a0923f72cd09afa7d0",
+      "p39_stage3_distribution\\charts\\testing_change_positive_hist.png": "cb701134187148debd4917de924a09a06b649e6f946a5c13191bb9f3c47871a4",
+      "p39_stage3_distribution\\charts\\testing_change_total_samples_box.png": "3bdeaef0d7a948a9ed7b0b2725fcee8db89222e5b54583c8ab2f9ecf0f102d06",
+      "p39_stage3_distribution\\charts\\testing_change_total_samples_hist.png": "26e46a3d80d5dc24812fac9ce3f985f4653c1b4f09e8e6069592e60baa421118",
+      "p39_stage3_distribution\\charts\\vaccination_total_doses_administered_box.png": "3ed33d66366cb83176121a008a76c3fb90f8400629c4fd048d3c879f4fe3777b",
+      "p39_stage3_distribution\\charts\\vaccination_total_doses_administered_hist.png": "e7f1095a021f286eee59fa8d04112f343b91e47ba47b6548170796e8376b0a21",
+      "p39_stage4_statistics\\stage4_analysis.py": "ae9db640c1de9fcff9c8a9d986b9dd6677743016f8b0f4e2c64f4972e320b77e",
+      "p39_stage4_statistics\\stage4_confidence_intervals.csv": "f616ef22517c02952dcc5fb396869c3d8940250eb548e5171b25a5f2fd982f13",
+      "p39_stage4_statistics\\stage4_descriptive_statistics.csv": "48693d82ac18f94d935d97bbd264fc24ca45c591b75b5d9c51afe1e4fd1bd23f",
+      "p39_stage4_statistics\\stage4_growth_analysis.csv": "1896a8e624d39a023595c3124d27a539522b217d7ba1e57c00cef0b5a8733a13",
+      "p39_stage4_statistics\\stage4_hypothesis_tests.csv": "3550876be1e020ec2adc2757438889e6f02e9c97eeb951d1a3d3f830441a72aa",
+      "p39_stage4_statistics\\stage4_manifest.json": "a02d6ea8b9195f9ac24f8890bf013feb0ae43cdcc9489b0b4b62c4e4a4f5132d",
+      "p39_stage4_statistics\\stage4_quality_checks.json": "6a344d2b853d052644a1f95162f8dcaf4068ecd1401b45aa671e027fa1ae5b35",
+      "p39_stage4_statistics\\stage4_report.md": "d9e34a7bb1f20aa69ea9e521cc803fb19f6e837a5dc52d9cdacd056311068d6a",
+      "p39_stage4_statistics\\stage4_sampling_results.csv": "d4126e85b4a57f887c7720bab5c44ec83079c6a92ed3b7f92d456f8a81a4426b",
+      "p39_stage4_statistics\\charts\\sampling_means_n30.png": "e208a6098d965a2ae32868039a20ad4e106278723db3b9b4f827f91363df38c9",
+      "p39_stage4_statistics\\charts\\sampling_means_n300.png": "ca087a198fd866364effcd5a36270466432ba9d4240cac2297fe3a068b438f2b",
+      "p39_stage5_correlation\\stage5_analysis.py": "b2c04f83f890ab26acb426204440774297b1c9f95540dea5b3b2df6bd056f850",
+      "p39_stage5_correlation\\stage5_correlation_results.csv": "609dd1af30e08da322e5a58d81af76282f6c6086bfa04066665f0e6dcb714530",
+      "p39_stage5_correlation\\stage5_lag_analysis.csv": "e470acab14a677096036d14e108421c5dde80c80fe5236c1c384fe09ecdc0c2c",
+      "p39_stage5_correlation\\stage5_manifest.json": "ba8c0131b22729104ce7519f0b33c5511e2ba457e9ea3c11d8be04dc3f223bd1",
+      "p39_stage5_correlation\\stage5_quality_checks.json": "06d519106bbe2619382502babdebbefdf380134d72b29df11315f3445c27f58f",
+      "p39_stage5_correlation\\stage5_report.md": "0d7b3cc3a577bfe530a6185c5a1d467f08db5f662d6100fdc01166c92ebed5df",
+      "p39_stage5_correlation\\stage5_state_correlations.csv": "f1d6f7e9d019634bd7fcdaa0cc8f40e5abdaffa949ea81eb7dc91390ffdb350c",
+      "p39_stage5_correlation\\stage5_temporal_autocorrelation.csv": "1e4e5ae189aa4c21db6fec86a3d41ccf12f787e4f379bde67eb97afdbdd3c2e9",
+      "p39_stage5_correlation\\charts\\correlation_heatmap.png": "abe50ab7bbbe2cb55044f27623062d54fc606ef21cb868e0599b2367aa134c09",
+      "p39_stage5_correlation\\charts\\interval_positivity_vs_case_rate_scatter.png": "fe8cfaee6f3bb3a8bc5e729cc70c52d36cb7c99341a09a1d565c8ccdcfd9e6bd",
+      "p39_stage5_correlation\\charts\\state_testing_case_correlations.png": "9d8f5b78e4fb821a40d29db6739c9f4f1fd07bf743b470bc66f33cc84067c47b",
+      "p39_stage5_correlation\\charts\\testing_volume_vs_case_rate_scatter.png": "024f5105c468174292d82ab186f35aaeda99a999b8c6a59b8c88e3399dc53f0b",
+      "p39_stage5_correlation\\charts\\vaccination_lag7_scatter.png": "cb0d279c443cc93902f91287169b0956395d948fb7e5c95a2b76a9711bfd5e9d",
+      "p39_stage4_independent_audit\\stage4_independent_audit.md": "b3f8e22dbf8713494b00ea617585b9cb87725442ed2e31329574e859803fdb02",
+      "p39_stage4_independent_audit\\stage4_independent_checks.json": "7854f61b41f0156763a60d46a4a533e9563e6285761b11bd2efb5e6c190b0b8b",
+      "p39_stage5_independent_audit\\stage5_independent_audit.md": "972198204cdba87fee387aea9373bc11531e09bb633bd38b50327193da0812e8",
+      "p39_stage5_independent_audit\\stage5_independent_checks.json": "b3292d4efb0d3d81f8318ac98a4bfd799c4f05a896c8d13e4c56597a4b5e46cf",
+      "covid_19_india.csv": "bb67458c4405f6d27c2304798a3b5c5213630f0a9f9f32a9d819cd85d9a326f1",
+      "StatewiseTestingDetails.csv": "8f7b4f3b995a43381569d892b0c911d4dd9de86a80b92bb71fb76e959316e090",
+      "covid_vaccine_statewise.csv": "c4b579204483cd4c75b79793ff4b16b9be1ee329c081cdbd40d9e4237737276d"
+    }
+  },
+  "independent_audit_hashes": {
+    "p39_stage6_independent_audit\\stage6_independent_audit.md": "273d572408bed980f477ee85d0407ed841d9e882a47bac02676d977fda2c9cd4",
+    "p39_stage6_independent_audit\\stage6_independent_checks.json": "24a863dd76d2da000ef900491abfd1ecac85b7e53aad4185d3e43b9bd0e16640"
+  },
+  "outputs": {
+    "charts\\01_overall_trends\\confirmed_7d_over_time.png": {
+      "bytes": 172239,
+      "sha256": "61d3db407250677a15d807902b82d4380b21842644a4e414b39119367079bc76"
+    },
+    "charts\\01_overall_trends\\confirmed_over_time.png": {
+      "bytes": 177103,
+      "sha256": "3716a74cd1c572cd1436dbe0332a932cd5b99ad67b073bd529026d970e315444"
+    },
+    "charts\\01_overall_trends\\deaths_over_time.png": {
+      "bytes": 190864,
+      "sha256": "1d92e0ddde2205740d1e4b741d81dcad7cc3863f5b068c7f503c57dec9c25708"
+    },
+    "charts\\01_overall_trends\\recoveries_over_time.png": {
+      "bytes": 172861,
+      "sha256": "c722898b45bb7414a41d82a4b9d944be962c1c52e1c904602de7a71a9b0107da"
+    },
+    "charts\\02_state_comparisons\\new_confirmed_small_multiples.png": {
+      "bytes": 1534089,
+      "sha256": "6b4db0eefa4feb4d926965b8d097a8f35ba92f221873ea0d898cd4aee9ee7a41"
+    },
+    "charts\\02_state_comparisons\\new_confirmed_state_boxplot.png": {
+      "bytes": 449580,
+      "sha256": "58bb1968b4c3db68c2d8915c63685b150938ad387f111b4349caf604e0b255c2"
+    },
+    "charts\\02_state_comparisons\\new_deaths_small_multiples.png": {
+      "bytes": 1493685,
+      "sha256": "0a0c1013f736d56d3311e3d5b4e72724b9207401ce3fcc39264a7d1fd09956f6"
+    },
+    "charts\\02_state_comparisons\\new_deaths_state_boxplot.png": {
+      "bytes": 318061,
+      "sha256": "8593674524b9d8dda07821bbbed6c6fa96f618c195728b7e92fedd69a1c75b10"
+    },
+    "charts\\02_state_comparisons\\state_cfr_common_date.png": {
+      "bytes": 131144,
+      "sha256": "3e35816dc262ad9f4619a49afe487702ff8bc9ffb5a8702fceffcc79935dd656"
+    },
+    "charts\\02_state_comparisons\\top10_confirmed.png": {
+      "bytes": 119894,
+      "sha256": "70ed6215f62b1e9df5be7cadde77a0abaefc60c73440ccd7789f3147ba979e8d"
+    },
+    "charts\\02_state_comparisons\\top10_deaths.png": {
+      "bytes": 117178,
+      "sha256": "4c72926e4adfdafc085ff7f53652edc8959aa671b2435fa35cab135bdf65e1e3"
+    },
+    "charts\\03_testing\\average_daily_testing_rate.png": {
+      "bytes": 261247,
+      "sha256": "378945e28c004f2e23cf9b97ef97c58a78f8f525157c68159bb7bc6dd459913a"
+    },
+    "charts\\03_testing\\interval_positivity_over_time.png": {
+      "bytes": 262962,
+      "sha256": "132ea501a115c5fee2f0e91df2e2b202c16a6fa939af3fc1418550ca8e4ab05f"
+    },
+    "charts\\03_testing\\interval_positivity_vs_case_rate_scatter.png": {
+      "bytes": 277674,
+      "sha256": "5cd2c090232f9404e139b3854cc826b825ebd22334f19f43cbc9c5da5c3e21c7"
+    },
+    "charts\\03_testing\\state_interval_positivity.png": {
+      "bytes": 243137,
+      "sha256": "d31d07e85513172253d5bf330ee4366e0a615140009cd9c99acd7216f1349fc8"
+    },
+    "charts\\03_testing\\state_testing_intensity.png": {
+      "bytes": 241782,
+      "sha256": "1a98486cec21f64e4d2009c2a7c87361bd974c4e0a11ff9f0139b3507621d017"
+    },
+    "charts\\03_testing\\testing_positivity_full_range.png": {
+      "bytes": 62016,
+      "sha256": "312516af869298c2189e701af4bd7f468ab7ea20917304a1c0064553ad3e80b3"
+    },
+    "charts\\03_testing\\testing_positivity_in_range.png": {
+      "bytes": 87965,
+      "sha256": "c284557fd5292855af5d7bd9a554dffbab39280f943bff4e9ec94a2d23626907"
+    },
+    "charts\\03_testing\\testing_volume_vs_case_rate_scatter.png": {
+      "bytes": 442836,
+      "sha256": "58c358a1b850eb2aa36f81d388f6ee14801e54becf1c0a849212a9ab300725c7"
+    },
+    "charts\\03_testing\\total_testing_volume_over_time.png": {
+      "bytes": 120197,
+      "sha256": "39e0c0ed8d1590b503e3158875830f1c012741be5b998ef7b7d14318d0f0b078"
+    },
+    "charts\\04_vaccination\\cumulative_vaccination_doses.png": {
+      "bytes": 150566,
+      "sha256": "b8c3cb0b98889d27e693e41ab1ef4f33a67bb9ca386c658a10edd2f355f970a1"
+    },
+    "charts\\04_vaccination\\india_first_vs_second_dose.png": {
+      "bytes": 161524,
+      "sha256": "28e5ed8a70180adb3787f694d400d6a615cf6298c4c21a265c7c0ed1c5737c06"
+    },
+    "charts\\04_vaccination\\state_cumulative_doses_common_date.png": {
+      "bytes": 150734,
+      "sha256": "2f52843439ebb96cce3a3d1fb9f7fce4480300c0fbf1aa2a013f510cd95a2acd"
+    },
+    "charts\\04_vaccination\\vaccination_interval_changes.png": {
+      "bytes": 259039,
+      "sha256": "92991efa4ccc278334c975df40dbf8d960f890dc6ce7fb7cb1bd55777cd01d79"
+    },
+    "charts\\04_vaccination\\vaccination_vs_following_cases.png": {
+      "bytes": 355206,
+      "sha256": "ad628dd4521fd88d4c36dae3755e313cd7c104712e56d0672ceffd960463e302"
+    },
+    "charts\\05_distribution\\boxplot_change_total_samples.png": {
+      "bytes": 48217,
+      "sha256": "1684f33cba3e3e936dd369aedae7848903e456d30778c716a7cf2c6752ddd1b0"
+    },
+    "charts\\05_distribution\\boxplot_interval_positivity_pct.png": {
+      "bytes": 43322,
+      "sha256": "d3494e1b09effde07efaa810940e824426f118384666eb9d304537d3931bc106"
+    },
+    "charts\\05_distribution\\boxplot_new_confirmed.png": {
+      "bytes": 59892,
+      "sha256": "8b9153144c3c7cbab58c412c9b9b20d5271e36843e6f1e712c5797fe614e4e8b"
+    },
+    "charts\\05_distribution\\boxplot_new_deaths.png": {
+      "bytes": 48280,
+      "sha256": "ecbd8e1acf15e64af0267dd5dc243363a27e71b8539d0288e60dd12faad1c3f1"
+    },
+    "charts\\05_distribution\\daily_confirmed_histogram.png": {
+      "bytes": 69522,
+      "sha256": "8530a20b6db13a5efddda31621bb7cbcd05ade65f96aa4925dc66741a5382bbf"
+    },
+    "charts\\05_distribution\\daily_deaths_histogram.png": {
+      "bytes": 67693,
+      "sha256": "077f1e13ba8c9fdadc800e5f73a7c728504b82e023e7a68ac01c24a04e88b6dd"
+    },
+    "charts\\05_distribution\\daily_recoveries_histogram.png": {
+      "bytes": 67727,
+      "sha256": "bd1501d229aad816cd2c1828fe0f24a3040381b42d034f07ac681b7efa774248"
+    },
+    "charts\\05_distribution\\testing_volume_histogram.png": {
+      "bytes": 60873,
+      "sha256": "0635f782f4d8d913908041a120188667a75427df5598f065e9078189c6d9975d"
+    },
+    "charts\\06_correlation\\correlation_heatmap.png": {
+      "bytes": 156809,
+      "sha256": "b1587d60d9dddc0c0c593e966d2d668b463b8a61c237507d77431b23cda5bf73"
+    },
+    "charts\\06_correlation\\daily_cases_deaths.png": {
+      "bytes": 221672,
+      "sha256": "bce11f02331f3a4499f575690ecca0118e487576195dbc2b4996b27c644ac76b"
+    },
+    "charts\\06_correlation\\daily_cases_recoveries.png": {
+      "bytes": 271176,
+      "sha256": "7eeb80b1e6e573ffcf6f1f2ad08d26308b28b1921c18eb74e1b60ca4921cbf8e"
+    },
+    "charts\\06_correlation\\positivity_case_rate.png": {
+      "bytes": 271758,
+      "sha256": "dd87738d78894eb30c8011364e7c1ce4fa57b640a9ca41dca11d252e009db15d"
+    },
+    "charts\\06_correlation\\state_correlation_comparison.png": {
+      "bytes": 219931,
+      "sha256": "483eb5c37e5849a3d67a4be554998dcd9fb25e1210ca1d25b4eb03d99cdae63f"
+    },
+    "charts\\06_correlation\\testing_volume_case_rate.png": {
+      "bytes": 422723,
+      "sha256": "a156b6d5b2ff3d6e98b8cad8e7e0cc9edc728d955cd0d837224f3ead8f235b3d"
+    },
+    "charts\\07_growth\\early_growth_fits_small_multiples.png": {
+      "bytes": 2196636,
+      "sha256": "21b324c8601522687d931a319d8a39a82725e2bc9315315e0e235da23346b80c"
+    },
+    "stage6_chart_catalogue.csv": {
+      "bytes": 13810,
+      "sha256": "7ea8720d8d0fc955ea598411e9d593d8cfd2b77bdffbf731c0efe69eda7bd597"
+    },
+    "stage6_quality_checks.json": {
+      "bytes": 16998,
+      "sha256": "02a8029eda11ed4c1fe2d47be82c1634c6ccbde7fdad5f520d01dc001d3490ad"
+    },
+    "stage6_report.md": {
+      "bytes": 3923,
+      "sha256": "8a10d405760a384bf624dede4b781d760b4f7f9e782681cc0d7dff0e7917bfe4"
+    },
+    "stage6_visualisation.py": {
+      "bytes": 56382,
+      "sha256": "2007628210c24be39fee75ee0808ae6a820f526ce78d7b81717210ef3cec9695"
+    }
+  },
+  "rerun_warning": "A normal rerun overwrites generated Stage 6 outputs only. `--targeted` rewrites only the 13 corrected charts plus catalogue, report, quality checks and manifest. Previous stages, original CSVs, and the independent audit are read-only. Manifest does not hash itself."
+}

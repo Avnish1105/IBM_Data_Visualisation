@@ -1,0 +1,55 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+ENV/
+**/.venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Test, build and editor artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.streamlit/secrets.toml
+**/.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+*.bak
+*.log
+*.out
+*.cache
+*.swp
+*.swo
+
+# Local install/runtime files
+p39_stage8_dashboard/.venv/
+.streamlit/
+**/.streamlit/
+
+# Superseded/intermediate copies retained locally; use the staged outputs
+analysis_output/
+p39_revised/
+p39_revised_auditfix/
+
+# Local inspection note contains workstation-specific file paths
+p39_stage8_dashboard/design_audit.md
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+**/secrets.json
+credentials.json
+**/credentials.json
+*_secrets.*
+**/*_secrets.*
+*_credentials.*
+**/*_credentials.*

@@ -1,0 +1,247 @@
+{
+  "overall_verdict": "CONDITIONAL PASS",
+  "checks": [
+    {
+      "check": "Manifest hashes and byte sizes",
+      "status": "PASS",
+      "independent_result": {
+        "verified": 18,
+        "mismatches": []
+      },
+      "expected_result": "All manifest inputs/outputs match hashes and byte sizes",
+      "difference": null,
+      "severity": "Info",
+      "correction_necessary": "No"
+    },
+    {
+      "check": "Core Stage 1 row counts",
+      "status": "PASS",
+      "independent_result": {
+        "cases": 18110,
+        "testing": 16335,
+        "vaccination": 7845
+      },
+      "expected_result": {
+        "cases": 18110,
+        "testing": 16335,
+        "vaccination": 7845
+      },
+      "difference": null,
+      "severity": "High",
+      "correction_necessary": "No"
+    },
+    {
+      "check": "All descriptive-statistic rows",
+      "status": "PASS",
+      "independent_result": {
+        "rows": 901,
+        "independently_recalculated": 901,
+        "mismatches": []
+      },
+      "expected_result": "901 rows; every reported measure agrees",
+      "difference": null,
+      "severity": "Info",
+      "correction_necessary": "No"
+    },
+    {
+      "check": "Sampling experiments",
+      "status": "PASS",
+      "independent_result": {
+        "rows": 4000,
+        "replicates": "{('proportional_stratified_by_state', 30): 1000, ('proportional_stratified_by_state', 300): 1000, ('simple_random_without_replacement', 30): 1000, ('simple_random_without_replacement', 300): 1000}",
+        "population_n": 17540,
+        "population_mean": 1824.6943557582667,
+        "exact_recalculation_mismatches": 0,
+        "examples": []
+      },
+      "expected_result": "4 designs Ã— 1,000 replicates; sample sizes 30/300; exact seeded draws reproduce",
+      "difference": null,
+      "severity": "Info",
+      "correction_necessary": "No"
+    },
+    {
+      "check": "Four cluster-bootstrap confidence intervals",
+      "status": "PASS",
+      "independent_result": {
+        "expected_recomputed": [
+          [
+            "daily_confirmed",
+            1754.9898942979457,
+            1047.273704390254,
+            2629.1171870208973,
+            35
+          ],
+          [
+            "daily_deaths",
+            23.121531155918987,
+            11.365118089652842,
+            38.51087908258939,
+            35
+          ],
+          [
+            "daily_recoveries",
+            1710.909652485995,
+            1037.1032023656273,
+            2535.948101389594,
+            35
+          ],
+          [
+            "interval_positivity",
+            4.154256556482719,
+            3.0044043462559618,
+            5.454209806287654,
+            34
+          ]
+        ],
+        "mismatches": []
+      },
+      "expected_result": "Identical state cluster estimands, 1,000 resamples, seed 42040",
+      "difference": null,
+      "severity": "Info",
+      "correction_necessary": "No"
+    },
+    {
+      "check": "Early-growth models",
+      "status": "PARTIAL",
+      "independent_result": {
+        "models": 35,
+        "model_mismatches": [],
+        "low_r2_below_0.5": [
+          "Andaman and Nicobar Islands",
+          "Arunachal Pradesh",
+          "Chandigarh",
+          "Delhi",
+          "Goa",
+          "Haryana",
+          "Himachal Pradesh",
+          "Jammu and Kashmir",
+          "Jharkhand",
+          "Karnataka",
+          "Kerala",
+          "Ladakh",
+          "Lakshadweep",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Meghalaya",
+          "Mizoram",
+          "Nagaland",
+          "Odisha",
+          "Puducherry",
+          "Rajasthan",
+          "Sikkim",
+          "Tamil Nadu",
+          "Telangana",
+          "Tripura",
+          "Uttar Pradesh"
+        ],
+        "nonpositive_growth": [
+          "Andaman and Nicobar Islands",
+          "Goa",
+          "Jammu and Kashmir",
+          "Madhya Pradesh",
+          "Nagaland",
+          "Puducherry",
+          "Punjab",
+          "Tamil Nadu",
+          "Tripura"
+        ]
+      },
+      "expected_result": "First 14 consecutive positive one-day values; NumPy log-linear fit matches",
+      "difference": "26 of 35 models have R-squared below 0.5; 9 show nonpositive estimated growth.",
+      "severity": "Medium",
+      "correction_necessary": "Review low-fit models before interpretation"
+    },
+    {
+      "check": "Wave periods",
+      "status": "PASS",
+      "independent_result": {
+        "period_comparison_file_exists": false,
+        "report_explicitly_says_periods_not_defined": true,
+        "project_reports_document_boundaries": false
+      },
+      "expected_result": "No invented periods; no wave comparison without documented boundaries",
+      "difference": null,
+      "severity": "Info",
+      "correction_necessary": "No"
+    },
+    {
+      "check": "Correlation/regression deferral",
+      "status": "PASS",
+      "independent_result": {
+        "script_uses_no_corr_call": true,
+        "report_defers": true
+      },
+      "expected_result": "Correlation/regression deferred",
+      "difference": null,
+      "severity": "Info",
+      "correction_necessary": "No"
+    },
+    {
+      "check": "Revisions, special labels, missingness and outliers",
+      "status": "PASS",
+      "independent_result": {
+        "negative_case_rows": 51,
+        "negative_testing_rows": 52,
+        "india_aggregate_rows": 212,
+        "outlier_removal": 0,
+        "specials": [
+          "Cases being reassigned to states",
+          "Unassigned"
+        ]
+      },
+      "expected_result": "Negative revisions retained; India separate; special/ambiguous categories excluded from state inference; no automatic outlier deletion",
+      "difference": null,
+      "severity": "Info",
+      "correction_necessary": "No"
+    },
+    {
+      "check": "Automated quality checks",
+      "status": "PARTIAL",
+      "independent_result": {
+        "keys": [
+          "input_rows",
+          "input_sha256",
+          "sampling",
+          "confidence_intervals",
+          "wave_periods",
+          "hypothesis_tests",
+          "growth",
+          "outliers_removed",
+          "missing_values_imputed",
+          "zero_division",
+          "regression"
+        ],
+        "has_input_hashes": true,
+        "does_not_recompute_CI_or_sample_draws": true,
+        "does_not_check_output_hashes": true
+      },
+      "expected_result": "Checks should assert actual generated calculations and outputs, not only record counts/limits",
+      "difference": null,
+      "severity": "Medium",
+      "correction_necessary": "Yes"
+    },
+    {
+      "check": "Audit write boundary",
+      "status": "PASS",
+      "independent_result": {
+        "audit outputs requested only": true,
+        "stage files read only": true
+      },
+      "expected_result": "Only the two requested audit files are written under audit directory",
+      "difference": null,
+      "severity": "Info",
+      "correction_necessary": "No"
+    }
+  ],
+  "independent_counts": {
+    "descriptive_rows": 901,
+    "sampling_rows": 4000,
+    "outlier_outputs_verified_by_manifest": true,
+    "input_output_hash_mismatches": [],
+    "early_growth_models": 35,
+    "negative_case_revision_rows": 51,
+    "negative_testing_revision_rows": 52,
+    "india_vaccine_rows": 212
+  },
+  "top_outlier_variables": "See the Stage 3 independent audit; Stage 4 inputs preserve earlier flags."
+}

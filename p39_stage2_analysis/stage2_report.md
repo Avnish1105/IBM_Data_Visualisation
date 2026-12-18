@@ -1,0 +1,5 @@
+# P39 Stage 2 — Data manipulation and feature engineering
+
+Stage 1 files were read only. Negative revisions are retained. A case interval is called a daily new count only when elapsed_days equals 1; multi-day interval totals and average daily rates remain explicit. Rolling means require seven consecutive observed daily values and include negative revisions. Monthly sums include only exact one-day increments and include coverage counts. Testing-to-case comparisons require exact state and start/end date matches; unmatched observations are retained and categorized. No interpolation or missing-value imputation is performed. CFR is cumulative deaths / cumulative confirmed × 100 where confirmed > 0; it is observed CFR, not infection fatality rate.
+
+State-level comparisons exclude only Unassigned and Cases being reassigned to states. Starred/ambiguous labels remain separate. India remains a separate vaccine aggregate. See `stage2_analysis_log.json` for match/exclusion accounting and `stage2_quality_checks.json` for checks.

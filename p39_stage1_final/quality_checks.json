@@ -1,0 +1,186 @@
+{
+  "checks": {
+    "cases": {
+      "row_count": {
+        "expected": 18110,
+        "actual": 18110,
+        "pass": true
+      },
+      "dates_valid": {
+        "invalid": 0,
+        "pass": true
+      },
+      "special_labels_preserved": {
+        "pass": true
+      },
+      "starred_labels_preserved": {
+        "pass": true
+      },
+      "approved_mappings_applied": {
+        "actual": {
+          "Telengana": 426,
+          "Karanataka": 1,
+          "Himanchal Pradesh": 1
+        },
+        "pass": true
+      },
+      "negative_change_flags_match_changes": {
+        "pass": true
+      }
+    },
+    "testing": {
+      "row_count": {
+        "expected": 16335,
+        "actual": 16335,
+        "pass": true
+      },
+      "exact_duplicates_removed": {
+        "expected": 1,
+        "actual": 1,
+        "pass": true
+      },
+      "whitespace_negative_normalized": {
+        "expected": 1,
+        "actual": 1,
+        "pass": true
+      },
+      "negative_exceeds_total": {
+        "expected": 3,
+        "actual": 3,
+        "pass": true
+      },
+      "interval_counts": {
+        "expected": {
+          "one_day": 15964,
+          "multi_day": 335
+        },
+        "actual": {
+          "one_day": 15964,
+          "multi_day": 335
+        },
+        "pass": true
+      },
+      "negative_change_flags_match_changes": {
+        "pass": true
+      },
+      "date_state_unique": {
+        "pass": true
+      }
+    },
+    "vaccination": {
+      "row_count": {
+        "expected": 7845,
+        "actual": 7845,
+        "pass": true
+      },
+      "all_numeric_missing_rows": {
+        "expected": 224,
+        "actual": 224,
+        "pass": true
+      },
+      "india_aggregate_rows": {
+        "expected": 212,
+        "actual": 212,
+        "pass": true
+      },
+      "negative_change_flags_match_changes": {
+        "pass": true
+      },
+      "dates_valid": {
+        "invalid": 0,
+        "pass": true
+      }
+    }
+  },
+  "details": {
+    "cases": {
+      "source_rows": 18110,
+      "output_rows": 18110,
+      "removed_rows": 0,
+      "state_mappings": {
+        "Telengana": 426,
+        "Karanataka": 1,
+        "Himanchal Pradesh": 1
+      },
+      "special_categories_preserved": [
+        "Cases being reassigned to states",
+        "Unassigned"
+      ],
+      "invalid_dates": 0,
+      "negative_changes": {
+        "confirmed": 48,
+        "cured": 2,
+        "deaths": 1
+      },
+      "suspicious_totals": 0,
+      "suspicious_total_scope": "Only flags rows where Cured > Confirmed or Deaths > Confirmed with Confirmed present; it does not detect all source inconsistencies.",
+      "negative_change_flags_actual": {
+        "confirmed": 48,
+        "cured": 2,
+        "deaths": 1
+      }
+    },
+    "testing": {
+      "source_rows": 16336,
+      "output_rows": 16335,
+      "exact_duplicates_removed": 1,
+      "whitespace_only_negative_normalized": 1,
+      "state_mappings": {},
+      "negative_exceeds_total_rows": 3,
+      "positive_exceeds_total_rows": 0,
+      "negative_changes": {
+        "total_samples": 23,
+        "negative": 26,
+        "positive": 12
+      },
+      "invalid_dates": 0,
+      "duplicate_date_state_combinations_after_exact_dedup": 0,
+      "interval_counts": {
+        "one_day": 15964,
+        "multi_day": 335
+      }
+    },
+    "vaccination": {
+      "source_rows": 7845,
+      "output_rows": 7845,
+      "removed_rows": 0,
+      "original_columns": [
+        "Updated On",
+        "State",
+        "Total Doses Administered",
+        "Sessions",
+        " Sites ",
+        "First Dose Administered",
+        "Second Dose Administered",
+        "Male (Doses Administered)",
+        "Female (Doses Administered)",
+        "Transgender (Doses Administered)",
+        " Covaxin (Doses Administered)",
+        "CoviShield (Doses Administered)",
+        "Sputnik V (Doses Administered)",
+        "AEFI",
+        "18-44 Years (Doses Administered)",
+        "45-60 Years (Doses Administered)",
+        "60+ Years (Doses Administered)",
+        "18-44 Years(Individuals Vaccinated)",
+        "45-60 Years(Individuals Vaccinated)",
+        "60+ Years(Individuals Vaccinated)",
+        "Male(Individuals Vaccinated)",
+        "Female(Individuals Vaccinated)",
+        "Transgender(Individuals Vaccinated)",
+        "Total Individuals Vaccinated"
+      ],
+      "trimmed_header_names": [
+        " Sites ",
+        " Covaxin (Doses Administered)"
+      ],
+      "state_mappings": {},
+      "all_numeric_missing_rows": 224,
+      "negative_values": 0,
+      "total_dose_component_mismatches": 0,
+      "india_rows_retained": 212,
+      "invalid_dates": 0
+    }
+  },
+  "all_checks_passed": true
+}

@@ -1,0 +1,20 @@
+{
+  "source_rows": 16336,
+  "output_rows": 16335,
+  "exact_duplicates_removed": 1,
+  "whitespace_only_negative_normalized": 1,
+  "state_mappings": {},
+  "negative_exceeds_total_rows": 3,
+  "positive_exceeds_total_rows": 0,
+  "negative_changes": {
+    "total_samples": 23,
+    "negative": 26,
+    "positive": 12
+  },
+  "invalid_dates": 0,
+  "duplicate_date_state_combinations_after_exact_dedup": 0,
+  "interval_counts": {
+    "one_day": 15964,
+    "multi_day": 335
+  }
+}

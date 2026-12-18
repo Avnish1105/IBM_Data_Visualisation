@@ -1,0 +1,143 @@
+{
+  "inputs": {
+    "cases": {
+      "path": "p39_stage1_final\\cases_cleaned.csv",
+      "sha256": "3d8752b1fdb315284f0d1c98290cd465e30042af2a3af11f312e8a018421b7e5"
+    },
+    "testing": {
+      "path": "p39_stage1_final\\testing_cleaned.csv",
+      "sha256": "5ea48703c910d2fd1eacd6a11d6ef08eaa6723bb7887457c573366706331ac01"
+    },
+    "vaccination": {
+      "path": "p39_stage1_final\\vaccination_cleaned.csv",
+      "sha256": "32a9beaad240881c2e6a98273a3502b8810b80a59975ee69833eb2090cbeaf9d"
+    },
+    "case_daily": {
+      "path": "p39_stage2_analysis\\cases_daily_features.csv",
+      "sha256": "8a9f61b8e9f9760a7ab0bd3b6d7d04d10c22b8d5e15a40769f15797b0a250a5d"
+    },
+    "case_monthly": {
+      "path": "p39_stage2_analysis\\cases_monthly_state_summary.csv",
+      "sha256": "67ff3883fce3df906087eb836da625bcc6a2b1bbd8902f27e43f4fca9f0fae3b"
+    },
+    "cfr": {
+      "path": "p39_stage2_analysis\\cases_state_date_cumulative_cfr.csv",
+      "sha256": "9ce7dfac76dc5651bb696c359a5b28b640286e134add594f7aa692e3d5900b67"
+    },
+    "test_compare": {
+      "path": "p39_stage2_analysis\\testing_case_interval_comparison.csv",
+      "sha256": "666849890ea0c69e5612e08e98156533796983b6271478c962195efa540ae9ca"
+    }
+  },
+  "outputs": {
+    "charts\\case_daily_new_confirmed_box.png": {
+      "bytes": 21172,
+      "sha256": "bc14b62cda84ad3f229d39bd48d6369897b3b0e1f920b67fdf892be307efc1d1"
+    },
+    "charts\\case_daily_new_confirmed_hist.png": {
+      "bytes": 25479,
+      "sha256": "3f0a458770d8a3d43149f355a7befd97b4b69c44f3b1fdb17e5aef33592c70a0"
+    },
+    "charts\\case_daily_new_deaths_box.png": {
+      "bytes": 17452,
+      "sha256": "c53e6e788eea04a08e1f454f39c75087109e5074be78eefd7a57eb79b5085b03"
+    },
+    "charts\\case_daily_new_deaths_hist.png": {
+      "bytes": 23879,
+      "sha256": "1b5630b34d1f1d1259816f099be162d181c7b220aba91db93551f5fb9e8e0b23"
+    },
+    "charts\\case_daily_new_recoveries_box.png": {
+      "bytes": 18146,
+      "sha256": "fc50e5e85d4aff11bb8cec1687907e87fc2d9e0ee31b288e4b778687ece119e4"
+    },
+    "charts\\case_daily_new_recoveries_hist.png": {
+      "bytes": 24434,
+      "sha256": "ddb222eb4112159d824cc36bcdb284fa8b3bb841b14e799dba413e6a93729969"
+    },
+    "charts\\cfr_cfr_percent_box.png": {
+      "bytes": 14688,
+      "sha256": "d4b48295aa70c5fa3c10c2a1f6f56d28635cdbe199b07408cbc23ead524ace6f"
+    },
+    "charts\\cfr_cfr_percent_hist.png": {
+      "bytes": 19692,
+      "sha256": "352192780a338f00fd2acc0b0f52404564d3df82b9a8a1bf198dd26553237ae8"
+    },
+    "charts\\new_confirmed_by_month_boxplot.png": {
+      "bytes": 44627,
+      "sha256": "20d18f401f908d40ed9ea4f777e0f9d300b0aeb20f20e36cc1d470a357fdf175"
+    },
+    "charts\\new_confirmed_by_state_boxplot.png": {
+      "bytes": 100122,
+      "sha256": "4f87aa12c3b8d3ec3e7ec1231ec7e3285d6226b842e1bfbac58cf3bbd7eb37cb"
+    },
+    "charts\\positivity_interval_positivity_pct_box.png": {
+      "bytes": 16750,
+      "sha256": "e21c067241bf0b808b96e98a41456076c228df1b929f7c7ac046c4aaf0e0fc93"
+    },
+    "charts\\positivity_interval_positivity_pct_hist.png": {
+      "bytes": 22014,
+      "sha256": "47c2aa230745c9e044574030a86816e18675bbbc5faff2a9c862dbbf861e8035"
+    },
+    "charts\\testing_change_positive_box.png": {
+      "bytes": 17934,
+      "sha256": "6b2c997cb1ef439597b7e7f27b2211ac02c688f1ddab61a0923f72cd09afa7d0"
+    },
+    "charts\\testing_change_positive_hist.png": {
+      "bytes": 20675,
+      "sha256": "cb701134187148debd4917de924a09a06b649e6f946a5c13191bb9f3c47871a4"
+    },
+    "charts\\testing_change_total_samples_box.png": {
+      "bytes": 16086,
+      "sha256": "3bdeaef0d7a948a9ed7b0b2725fcee8db89222e5b54583c8ab2f9ecf0f102d06"
+    },
+    "charts\\testing_change_total_samples_hist.png": {
+      "bytes": 21779,
+      "sha256": "26e46a3d80d5dc24812fac9ce3f985f4653c1b4f09e8e6069592e60baa421118"
+    },
+    "charts\\vaccination_total_doses_administered_box.png": {
+      "bytes": 19278,
+      "sha256": "3ed33d66366cb83176121a008a76c3fb90f8400629c4fd048d3c879f4fe3777b"
+    },
+    "charts\\vaccination_total_doses_administered_hist.png": {
+      "bytes": 22358,
+      "sha256": "e7f1095a021f286eee59fa8d04112f343b91e47ba47b6548170796e8376b0a21"
+    },
+    "stage3_analysis.py": {
+      "bytes": 16013,
+      "sha256": "4efdefc76708f18d3f7b1ae796f18b97382d79234cd61b44a9d51a0c7bcb7368"
+    },
+    "stage3_categorical_summary.csv": {
+      "bytes": 10468,
+      "sha256": "f7e8a3382b3f7dfddd173d4c2cbb6f573abba864ff4b3424700eeef15b08152d"
+    },
+    "stage3_input_inspection.md": {
+      "bytes": 11762,
+      "sha256": "467da186b79ea1204ec71d2e522fca16de2c552daaf8ff83447bbfa533be27a8"
+    },
+    "stage3_missingness_summary.csv": {
+      "bytes": 2592,
+      "sha256": "2dca017ec9278c6e9f174483eee9ff5153decb5f64c264537254fb9842b98084"
+    },
+    "stage3_numeric_summary.csv": {
+      "bytes": 9218,
+      "sha256": "bf29c2f3ae3620efe680a0b12c9124f6374a2e49b4dd912bc56c4785ab2be7f5"
+    },
+    "stage3_outlier_summary.csv": {
+      "bytes": 6232490,
+      "sha256": "7b734c43a990941eb789799aee4b5d1154f56ea8e77f28e42028295b03779def"
+    },
+    "stage3_quality_checks.json": {
+      "bytes": 970,
+      "sha256": "2cbf61ddda635860bc841e2565916be72193ca5501dbbad91562acc195f4e383"
+    },
+    "stage3_report.md": {
+      "bytes": 1954,
+      "sha256": "4d39af90ca7031afaaffc201c9b589f5da7a515204665490bdd5d8a8cbcec4c6"
+    },
+    "stage3_testing_positivity.csv": {
+      "bytes": 3861709,
+      "sha256": "f8d10713374cbbc5f66dca30e530afc6f3b215ccc1e3b1dac3207b80343ec17b"
+    }
+  },
+  "rerun_warning": "Rerunning stage3_analysis.py overwrites generated Stage 3 CSV, JSON, Markdown and chart filenames inside p39_stage3_distribution. It reads Stage 1/2 inputs only. Manifest does not hash itself."
+}

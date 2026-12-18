@@ -1,0 +1,36 @@
+{
+  "input_rows": {
+    "cases": 18110,
+    "testing": 16335,
+    "vaccination": 7845
+  },
+  "positivity": {
+    "calculated": 5456,
+    "statuses": {
+      "missing_required_input": 10794,
+      "calculated": 5448,
+      "nonpositive_total_sample_change": 50,
+      "negative_revision_not_interpretable": 35,
+      "outside_0_100_flagged": 8
+    },
+    "out_of_range": 8,
+    "invalid_revision_rows": 35
+  },
+  "outlier_rows": 37147,
+  "case_special_labels_excluded_from_state_boxplot": [
+    "Cases being reassigned to states",
+    "Unassigned"
+  ],
+  "ambiguous_labels_excluded_from_state_boxplot": [
+    "Bihar****",
+    "Dadra and Nagar Haveli",
+    "Dadra and Nagar Haveli and Daman and Diu",
+    "Daman & Diu",
+    "Madhya Pradesh***",
+    "Maharashtra***"
+  ],
+  "india_rows_separated": 212,
+  "wave_analysis": "not performed; no documented boundaries",
+  "formal_inference": "not performed",
+  "missing_imputation": "none"
+}

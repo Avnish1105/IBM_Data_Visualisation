@@ -1,0 +1,137 @@
+variable,category,count,proportion,rare_category,special_or_aggregate,state_comparison_status
+cases.state_or_area,Kerala,560,0.030922142462727776,False,False,retained
+cases.state_or_area,Delhi,528,0.029155162893429044,False,False,retained
+cases.state_or_area,Telangana,528,0.029155162893429044,False,False,retained
+cases.state_or_area,Rajasthan,527,0.02909994478188846,False,False,retained
+cases.state_or_area,Haryana,526,0.029044726670347874,False,False,retained
+cases.state_or_area,Uttar Pradesh,526,0.029044726670347874,False,False,retained
+cases.state_or_area,Ladakh,523,0.02887907233572612,False,False,retained
+cases.state_or_area,Tamil Nadu,523,0.02887907233572612,False,False,retained
+cases.state_or_area,Jammu and Kashmir,521,0.02876863611264495,False,False,retained
+cases.state_or_area,Karnataka,521,0.02876863611264495,False,False,retained
+cases.state_or_area,Punjab,521,0.02876863611264495,False,False,retained
+cases.state_or_area,Maharashtra,520,0.02871341800110436,False,False,retained
+cases.state_or_area,Andhra Pradesh,518,0.02860298177802319,False,False,retained
+cases.state_or_area,Uttarakhand,515,0.028437327443401435,False,False,retained
+cases.state_or_area,Odisha,514,0.02838210933186085,False,False,retained
+cases.state_or_area,Puducherry,512,0.02827167310877968,False,False,retained
+cases.state_or_area,West Bengal,512,0.02827167310877968,False,False,retained
+cases.state_or_area,Chandigarh,511,0.028216454997239095,False,False,retained
+cases.state_or_area,Chhattisgarh,511,0.028216454997239095,False,False,retained
+cases.state_or_area,Gujarat,510,0.02816123688569851,False,False,retained
+cases.state_or_area,Himachal Pradesh,509,0.028106018774157925,False,False,retained
+cases.state_or_area,Madhya Pradesh,508,0.02805080066261734,False,False,retained
+cases.state_or_area,Bihar,506,0.027940364439536167,False,False,retained
+cases.state_or_area,Manipur,506,0.027940364439536167,False,False,retained
+cases.state_or_area,Mizoram,505,0.02788514632799558,False,False,retained
+cases.state_or_area,Andaman and Nicobar Islands,504,0.027829928216454997,False,False,retained
+cases.state_or_area,Goa,504,0.027829928216454997,False,False,retained
+cases.state_or_area,Assam,498,0.027498619547211486,False,False,retained
+cases.state_or_area,Jharkhand,498,0.027498619547211486,False,False,retained
+cases.state_or_area,Arunachal Pradesh,496,0.027388183324130316,False,False,retained
+cases.state_or_area,Tripura,492,0.027167310877967973,False,False,retained
+cases.state_or_area,Meghalaya,485,0.026780784097183877,False,False,retained
+cases.state_or_area,Dadra and Nagar Haveli and Daman and Diu,461,0.02545554942020983,False,False,separately_identified_ambiguous
+cases.state_or_area,Nagaland,452,0.02495858641634456,False,False,retained
+cases.state_or_area,Sikkim,445,0.024572059635560462,False,False,retained
+cases.state_or_area,Lakshadweep,244,0.013473219215902816,False,False,retained
+cases.state_or_area,Cases being reassigned to states,60,0.0033130866924351186,False,True,excluded_special
+cases.state_or_area,Unassigned,3,0.00016565433462175595,True,True,excluded_special
+cases.state_or_area,Bihar****,2,0.00011043622308117063,True,False,separately_identified_ambiguous
+cases.state_or_area,Dadra and Nagar Haveli,2,0.00011043622308117063,True,False,separately_identified_ambiguous
+cases.state_or_area,Daman & Diu,1,5.521811154058531e-05,True,False,separately_identified_ambiguous
+cases.state_or_area,Madhya Pradesh***,1,5.521811154058531e-05,True,False,separately_identified_ambiguous
+cases.state_or_area,Maharashtra***,1,5.521811154058531e-05,True,False,separately_identified_ambiguous
+testing.state,Kerala,497,0.030425466789103153,False,False,retained
+testing.state,West Bengal,493,0.03018059381695745,False,False,retained
+testing.state,Haryana,492,0.03011937557392103,False,False,retained
+testing.state,Madhya Pradesh,492,0.03011937557392103,False,False,retained
+testing.state,Odisha,492,0.03011937557392103,False,False,retained
+testing.state,Karnataka,491,0.030058157330884603,False,False,retained
+testing.state,Punjab,491,0.030058157330884603,False,False,retained
+testing.state,Rajasthan,491,0.030058157330884603,False,False,retained
+testing.state,Tamil Nadu,491,0.030058157330884603,False,False,retained
+testing.state,Uttarakhand,491,0.030058157330884603,False,False,retained
+testing.state,Bihar,489,0.029935720844811754,False,False,retained
+testing.state,Delhi,489,0.029935720844811754,False,False,retained
+testing.state,Jammu and Kashmir,489,0.029935720844811754,False,False,retained
+testing.state,Uttar Pradesh,489,0.029935720844811754,False,False,retained
+testing.state,Andhra Pradesh,488,0.029874502601775328,False,False,retained
+testing.state,Himachal Pradesh,488,0.029874502601775328,False,False,retained
+testing.state,Maharashtra,488,0.029874502601775328,False,False,retained
+testing.state,Gujarat,487,0.029813284358738906,False,False,retained
+testing.state,Jharkhand,484,0.02962962962962963,False,False,retained
+testing.state,Nagaland,484,0.02962962962962963,False,False,retained
+testing.state,Goa,483,0.029568411386593205,False,False,retained
+testing.state,Chhattisgarh,482,0.02950719314355678,False,False,retained
+testing.state,Chandigarh,479,0.029323538414447504,False,False,retained
+testing.state,Puducherry,478,0.02926232017141108,False,False,retained
+testing.state,Arunachal Pradesh,477,0.029201101928374655,False,False,retained
+testing.state,Assam,469,0.028711355984083257,False,False,retained
+testing.state,Mizoram,465,0.028466483011937556,False,False,retained
+testing.state,Andaman and Nicobar Islands,453,0.02773186409550046,False,False,retained
+testing.state,Tripura,447,0.02736455463728191,False,False,retained
+testing.state,Telangana,419,0.025650443832262015,False,False,retained
+testing.state,Sikkim,413,0.025283134374043465,False,False,retained
+testing.state,Meghalaya,409,0.025038261401897764,False,False,retained
+testing.state,Manipur,406,0.02485460667278849,False,False,retained
+testing.state,Ladakh,294,0.017998163452708906,False,False,retained
+testing.state,Lakshadweep,195,0.011937557392102846,False,False,retained
+testing.state,Dadra and Nagar Haveli and Daman and Diu,170,0.010407101316192225,False,False,separately_identified_ambiguous
+vaccination.state,Delhi,213,0.027151051625239005,False,False,retained
+vaccination.state,Andaman and Nicobar Islands,212,0.027023581899298918,False,False,retained
+vaccination.state,Andhra Pradesh,212,0.027023581899298918,False,False,retained
+vaccination.state,Arunachal Pradesh,212,0.027023581899298918,False,False,retained
+vaccination.state,Assam,212,0.027023581899298918,False,False,retained
+vaccination.state,Bihar,212,0.027023581899298918,False,False,retained
+vaccination.state,Chandigarh,212,0.027023581899298918,False,False,retained
+vaccination.state,Chhattisgarh,212,0.027023581899298918,False,False,retained
+vaccination.state,Dadra and Nagar Haveli and Daman and Diu,212,0.027023581899298918,False,False,separately_identified_ambiguous
+vaccination.state,Goa,212,0.027023581899298918,False,False,retained
+vaccination.state,Gujarat,212,0.027023581899298918,False,False,retained
+vaccination.state,Haryana,212,0.027023581899298918,False,False,retained
+vaccination.state,Himachal Pradesh,212,0.027023581899298918,False,False,retained
+vaccination.state,India,212,0.027023581899298918,False,True,separate_aggregate
+vaccination.state,Jammu and Kashmir,212,0.027023581899298918,False,False,retained
+vaccination.state,Jharkhand,212,0.027023581899298918,False,False,retained
+vaccination.state,Karnataka,212,0.027023581899298918,False,False,retained
+vaccination.state,Kerala,212,0.027023581899298918,False,False,retained
+vaccination.state,Ladakh,212,0.027023581899298918,False,False,retained
+vaccination.state,Lakshadweep,212,0.027023581899298918,False,False,retained
+vaccination.state,Madhya Pradesh,212,0.027023581899298918,False,False,retained
+vaccination.state,Maharashtra,212,0.027023581899298918,False,False,retained
+vaccination.state,Manipur,212,0.027023581899298918,False,False,retained
+vaccination.state,Meghalaya,212,0.027023581899298918,False,False,retained
+vaccination.state,Mizoram,212,0.027023581899298918,False,False,retained
+vaccination.state,Nagaland,212,0.027023581899298918,False,False,retained
+vaccination.state,Odisha,212,0.027023581899298918,False,False,retained
+vaccination.state,Puducherry,212,0.027023581899298918,False,False,retained
+vaccination.state,Punjab,212,0.027023581899298918,False,False,retained
+vaccination.state,Rajasthan,212,0.027023581899298918,False,False,retained
+vaccination.state,Sikkim,212,0.027023581899298918,False,False,retained
+vaccination.state,Tamil Nadu,212,0.027023581899298918,False,False,retained
+vaccination.state,Telangana,212,0.027023581899298918,False,False,retained
+vaccination.state,Tripura,212,0.027023581899298918,False,False,retained
+vaccination.state,Uttar Pradesh,212,0.027023581899298918,False,False,retained
+vaccination.state,Uttarakhand,212,0.027023581899298918,False,False,retained
+vaccination.state,West Bengal,212,0.027023581899298918,False,False,retained
+cases.month,2021-07,1118,0.06159100925517849,False,False,retained
+cases.month,2021-01,1116,0.06148082855883649,False,False,retained
+cases.month,2021-03,1116,0.06148082855883649,False,False,retained
+cases.month,2021-05,1116,0.06148082855883649,False,False,retained
+cases.month,2020-12,1106,0.06092992507712649,False,False,retained
+cases.month,2020-07,1103,0.06076465403261349,False,False,retained
+cases.month,2020-08,1085,0.05977302776553548,False,False,retained
+cases.month,2020-10,1085,0.05977302776553548,False,False,retained
+cases.month,2021-06,1084,0.059717937417364475,False,False,retained
+cases.month,2020-06,1081,0.059552666372851476,False,False,retained
+cases.month,2021-04,1080,0.059497576024680476,False,False,retained
+cases.month,2020-05,1069,0.05889158219479947,False,False,retained
+cases.month,2020-09,1050,0.057844865579550465,False,False,retained
+cases.month,2020-11,1050,0.057844865579550465,False,False,retained
+cases.month,2021-02,1008,0.055531070956368445,False,False,retained
+cases.month,2020-04,960,0.052886734244160426,False,False,retained
+cases.month,2020-03,498,0.02743499338915822,False,False,retained
+cases.month,2021-08,396,0.021815777875716175,False,False,retained
+cases.month,2020-02,29,0.0015976200969590128,False,False,retained
+cases.month,2020-01,2,0.00011018069634200089,True,False,retained

@@ -1,0 +1,63 @@
+{
+  "stage1_inputs_read_only": {
+    "cases": {
+      "file": "cases_cleaned.csv",
+      "sha256": "3d8752b1fdb315284f0d1c98290cd465e30042af2a3af11f312e8a018421b7e5"
+    },
+    "testing": {
+      "file": "testing_cleaned.csv",
+      "sha256": "5ea48703c910d2fd1eacd6a11d6ef08eaa6723bb7887457c573366706331ac01"
+    },
+    "vaccination": {
+      "file": "vaccination_cleaned.csv",
+      "sha256": "32a9beaad240881c2e6a98273a3502b8810b80a59975ee69833eb2090cbeaf9d"
+    }
+  },
+  "outputs": {
+    "cases_daily_features.csv": {
+      "bytes": 4281366,
+      "sha256": "8a9f61b8e9f9760a7ab0bd3b6d7d04d10c22b8d5e15a40769f15797b0a250a5d"
+    },
+    "cases_latest_by_area.csv": {
+      "bytes": 10879,
+      "sha256": "b8242719b5d09cc3747237e6ac4fcd927575884b40af8f87422f3550f693cce0"
+    },
+    "cases_monthly_state_summary.csv": {
+      "bytes": 24718,
+      "sha256": "67ff3883fce3df906087eb836da625bcc6a2b1bbd8902f27e43f4fca9f0fae3b"
+    },
+    "cases_state_date_cumulative_cfr.csv": {
+      "bytes": 4272328,
+      "sha256": "9ce7dfac76dc5651bb696c359a5b28b640286e134add594f7aa692e3d5900b67"
+    },
+    "input_inspection.md": {
+      "bytes": 4661,
+      "sha256": "0491524557b55abaf2b6f50facfaf06770c6ca40422fdb648c521408569c9195"
+    },
+    "stage2_analysis.py": {
+      "bytes": 10639,
+      "sha256": "61bda9e4ff257ee514a078a5b2fa6c61bd2bc31206f249d4de2e31131efc5d39"
+    },
+    "stage2_analysis_log.json": {
+      "bytes": 3390,
+      "sha256": "94824c080385733f68e2dc026c1c9c2d90216b1247711989e8de23c131f43f61"
+    },
+    "stage2_quality_checks.json": {
+      "bytes": 724,
+      "sha256": "9580e2312933962a03f531f91737dced0f700faef36e0f3d3250fde4ac3b081e"
+    },
+    "stage2_report.md": {
+      "bytes": 1040,
+      "sha256": "07f6c87133ea9015d9b523e707bfa9cf24ab99294e5092ca85b92ff487bbecef"
+    },
+    "testing_case_interval_comparison.csv": {
+      "bytes": 3065605,
+      "sha256": "666849890ea0c69e5612e08e98156533796983b6271478c962195efa540ae9ca"
+    },
+    "vaccination_analysis_reference.csv": {
+      "bytes": 1774261,
+      "sha256": "010c60507d9197bdff8b1a3a1faf4b5172cb8f4ef1a1d6bfb980ba13dc4e0ee5"
+    }
+  },
+  "manifest_self_hash": "not included by design"
+}

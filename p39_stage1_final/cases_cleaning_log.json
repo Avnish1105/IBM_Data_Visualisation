@@ -1,0 +1,27 @@
+{
+  "source_rows": 18110,
+  "output_rows": 18110,
+  "removed_rows": 0,
+  "state_mappings": {
+    "Telengana": 426,
+    "Karanataka": 1,
+    "Himanchal Pradesh": 1
+  },
+  "special_categories_preserved": [
+    "Cases being reassigned to states",
+    "Unassigned"
+  ],
+  "invalid_dates": 0,
+  "negative_changes": {
+    "confirmed": 48,
+    "cured": 2,
+    "deaths": 1
+  },
+  "suspicious_totals": 0,
+  "suspicious_total_scope": "Only flags rows where Cured > Confirmed or Deaths > Confirmed with Confirmed present; it does not detect all source inconsistencies.",
+  "negative_change_flags_actual": {
+    "confirmed": 48,
+    "cured": 2,
+    "deaths": 1
+  }
+}

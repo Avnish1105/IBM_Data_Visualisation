@@ -1,0 +1,147 @@
+{
+  "audit_scope": "Independent read-only verification of Stage 6 outputs using Stage 1-5 source data. stage6_visualisation.py was not run.",
+  "overall_verdict": "FAIL",
+  "checks": [
+    {
+      "area": "Input integrity: Stage 1 row counts and Stage 6 input hashes",
+      "status": "PASS",
+      "expected": "Cases 18,110; testing 16,335; vaccination 7,845; all 15 manifest inputs exist and match listed sizes and SHA-256.",
+      "independent_result": "Row counts were 18,110 / 16,335 / 7,845. All 15 input entries existed; every byte size and SHA-256 matched.",
+      "evidence": "p39_stage6_visualisation/stage6_manifest.json inputs; independently hashed files.",
+      "severity": "None",
+      "correction_necessary": false
+    },
+    {
+      "area": "Stage 6 output hashes and sizes",
+      "status": "PASS",
+      "expected": "All 44 manifest outputs match their actual file sizes and hashes.",
+      "independent_result": "All 44 outputs existed and every byte size and SHA-256 matched. Manifest itself is not included in its own outputs, consistent with non-self-referential hashing.",
+      "evidence": "p39_stage6_visualisation/stage6_manifest.json outputs; independent hash/size scan.",
+      "severity": "None",
+      "correction_necessary": false
+    },
+    {
+      "area": "Prior-stage and original-source integrity",
+      "status": "PASS",
+      "expected": "Stage 1-5 inputs, the two prior independent audits and original CSVs remain unchanged relative to the Stage 6 baseline hashes.",
+      "independent_result": "All 82 entries in previous_stage_folder_hashes matched their current hashes. All three original CSV hashes also matched the manifest. The Stage 6 script writes to its own output folder only; this audit wrote only the two requested audit files.",
+      "evidence": "p39_stage6_visualisation/stage6_manifest.json previous_stage_folder_hashes; lines 24-29 and output paths in p39_stage6_visualisation/stage6_visualisation.py.",
+      "severity": "None",
+      "correction_necessary": false
+    },
+    {
+      "area": "Chart count, catalogue and image integrity",
+      "status": "PASS",
+      "expected": "40 distinct PNG charts exist, open, correspond one-to-one with catalogue entries, and meet the image quality threshold.",
+      "independent_result": "40 PNGs and 40 unique catalogue paths; no missing or extra chart paths. All 40 PNGs verified and reopened; smallest dimensions were 2060 × 1168; no duplicate file hashes.",
+      "evidence": "p39_stage6_visualisation/charts; stage6_chart_catalogue.csv; independent Pillow verification.",
+      "severity": "None",
+      "correction_necessary": false
+    },
+    {
+      "area": "Common-date case rankings",
+      "status": "PASS",
+      "expected": "Top case/death state rankings use a shared observation date and exclude special/ambiguous labels.",
+      "independent_result": "Independently derived latest common date was 2021-08-11 with 35 comparable state/UT rows. The top confirmed-case values reproduced the plotted ordering (Maharashtra, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Uttar Pradesh, West Bengal, Delhi, Chhattisgarh, Odisha). Code excludes special and ambiguous labels.",
+      "evidence": "p39_stage6_visualisation/stage6_visualisation.py:36-42; chart catalogue entries for top10_confirmed.png and top10_deaths.png.",
+      "severity": "None",
+      "correction_necessary": false
+    },
+    {
+      "area": "Overall seven-day rolling-average chart",
+      "status": "FAIL",
+      "expected": "The total rolling average should equal a seven-calendar-day rolling mean of the comparable daily total, with missing windows left missing.",
+      "independent_result": "The script sums state-level rolling averages and pandas sum converts all-missing values to 0. This differs from independently rolling the daily total on 72 of 553 comparable dates with a defined seven-day window. On 2021-07-28 the chart source calculation is 31,682.9 cases/day versus 37,154.6 cases/day when rolling the comparable daily total (about 14.7% lower). On 2020-01-30 the chart calculation is 0 despite zero nonmissing state rolling values.",
+      "evidence": "p39_stage6_visualisation/stage6_visualisation.py:33-35; chart charts/01_overall_trends/confirmed_7d_over_time.png; independent calculation from p39_stage2_analysis/cases_daily_features.csv.",
+      "severity": "High",
+      "correction_necessary": true,
+      "recommended_correction": "Aggregate the comparable daily one-day case counts by date first, then calculate a seven-consecutive-calendar-day rolling mean; preserve undefined windows as missing."
+    },
+    {
+      "area": "State testing/positivity rankings",
+      "status": "PARTIAL",
+      "expected": "Comparable state rankings exclude special/ambiguous labels and use comparable time windows or clearly disclose non-comparable coverage.",
+      "independent_result": "The testing intensity and positivity rankings are medians over each state's full available interval history rather than a common date/window. The positivity ranking includes the ambiguous combined label 'Dadra and Nagar Haveli and Daman and Diu' among its 25 bars. Its positivity coverage is 2020-04-09 through 2020-10-20 (170 rows), while Maharashtra coverage runs 2020-04-05 through 2021-08-10 (488 rows). The chart catalogue says top-25 by median but does not give common-period coverage per state.",
+      "evidence": "p39_stage6_visualisation/stage6_visualisation.py:79-83; charts/03_testing/state_interval_positivity.png; stage6_chart_catalogue.csv.",
+      "severity": "Medium",
+      "correction_necessary": true,
+      "recommended_correction": "Exclude the ambiguous label from state comparison, and either restrict each ranking to an explicitly shared period or label per-state coverage and limit the interpretation to period-specific medians."
+    },
+    {
+      "area": "Testing positivity calculations and display filtering",
+      "status": "PASS",
+      "expected": "Full-range positivity retains all valid values; in-range display excludes only the eight out-of-range values without changing the data.",
+      "independent_result": "Stage 3 source contains 5,456 nonmissing interval positivity values; 5,448 are within 0-100% and 8 are above 100% (none below zero). The in-range chart count is 5,448; full-range chart count is 5,456. The 8 invalid display values remain present in the source and full-range chart. The calculations are interval positivity, not daily positivity.",
+      "evidence": "charts/03_testing/testing_positivity_full_range.png; testing_positivity_in_range.png; stage6_visualisation.py:63-66; stage3_testing_positivity.csv.",
+      "severity": "None",
+      "correction_necessary": false
+    },
+    {
+      "area": "Vaccination chart and India aggregate separation",
+      "status": "PASS",
+      "expected": "State/UT common-date comparison is 2021-08-09; India aggregate is not ranked with states.",
+      "independent_result": "The common-date calculation reproduces 2021-08-09; the state comparison has 20 bars and excludes India. The separate India trend chart uses the India aggregate. Captions identify raw doses, not per-capita coverage.",
+      "evidence": "p39_stage6_visualisation/stage6_visualisation.py:83-95; charts/04_vaccination/state_cumulative_doses_common_date.png and india_first_vs_second_dose.png.",
+      "severity": "None",
+      "correction_necessary": false
+    },
+    {
+      "area": "Correlation charts against Stage 5 results",
+      "status": "FAIL",
+      "expected": "Displayed coefficients and n should describe the same plotted observations and use Stage 5's comparable-state population.",
+      "independent_result": "Stage 6 correlation plots use all matched rows, including 152 rows for the ambiguous Dadra and Nagar Haveli and Daman and Diu label. Stage 5 pooled results exclude those rows: testing volume uses n=16,066, but Stage 6 plots 16,218 points and titles them with n=16,218 while displaying Stage 5 r=0.5721 / rho=0.7856. Independent coefficients on the plotted 16,218 rows are r=0.57285 / rho=0.78903. For positivity, Stage 6 plots n=5,390 and displays Stage 5 coefficients based on n=5,259; 131 plotted rows are from the ambiguous label. The full plotted positivity sample has Spearman rho=0.68425, compared with displayed Stage 5 rho=0.69357. The Stage 6 fitted line is also fit to the larger plotting sample, while the displayed coefficients are from the smaller Stage 5 population. The heatmap is recalculated on all matched rows and does not show pairwise n, so it is not demonstrably the same filtered population as Stage 5's tabulated pooled results.",
+      "evidence": "p39_stage6_visualisation/stage6_visualisation.py:69-77 and 106-117; charts/03_testing/interval_positivity_vs_case_rate_scatter.png; charts/06_correlation/testing_volume_case_rate.png, positivity_case_rate.png and correlation_heatmap.png; Stage 5 stage5_correlation_results.csv.",
+      "severity": "High",
+      "correction_necessary": true,
+      "recommended_correction": "Apply the same special/ambiguous-state exclusion as Stage 5 before plotting and fitting; compute displayed coefficients and n from the exact plotted rows, or clearly report separate samples. Show pairwise sample counts for each heatmap cell."
+    },
+    {
+      "area": "Pooled distribution population and report wording",
+      "status": "PARTIAL",
+      "expected": "Distribution charts should identify whether they include special and historically ambiguous reporting categories.",
+      "independent_result": "The daily case/death/recovery histograms and pooled boxplots use all nonmissing numeric rows without category filtering: 18,061 observations each, including 521 rows from special/ambiguous labels (59 Cases being reassigned to states, 459 combined DNH-DD, and three other one-row categories). Comparable-state charts use 17,540 observations. stage6_report.md says distributions retain observations for comparable labels, which does not describe this source population.",
+      "evidence": "p39_stage6_visualisation/stage6_visualisation.py:97-103; p39_stage6_visualisation/stage6_report.md:8; catalogue entries for daily_*_histogram.png and boxplot_new_*.png.",
+      "severity": "Medium",
+      "correction_necessary": true,
+      "recommended_correction": "Either filter special/ambiguous categories from these state-distribution charts or explicitly label and document the all-category population and correct the report wording."
+    },
+    {
+      "area": "Early-growth visualisation",
+      "status": "PASS",
+      "expected": "35 Stage 4 models, 14 correctly selected one-day positive observations each; 26 weak fits and 9 nonpositive growth estimates disclosed.",
+      "independent_result": "All 35 model windows reproduced 14 observations each (490 total); every selected observation had elapsed_days=1 and positive new_confirmed. Independent counts were 26 R-squared values below 0.5 and 9 daily growth estimates <=0. The chart explicitly states these are not wave definitions. X axes show observation indices 0-13 rather than calendar dates, a minor interpretability limitation.",
+      "evidence": "p39_stage6_visualisation/stage6_visualisation.py:124-129; charts/07_growth/early_growth_fits_small_multiples.png; Stage 4 stage4_growth_analysis.csv and Stage 2 cases_daily_features.csv.",
+      "severity": "Low",
+      "correction_necessary": false,
+      "note": "Consider adding a shared day index label or date range for each panel."
+    },
+    {
+      "area": "Axes, readability, duplicated charts and unsupported claims",
+      "status": "PARTIAL",
+      "expected": "Axes and units are readable, extreme values are not misleadingly hidden, no duplicates, and no invented waves or causal claims.",
+      "independent_result": "All charts open at high resolution and no duplicate images were found. Most titles, units, and legends are readable. The positivity-vs-case scatter includes eight >100% values, including a maximum of 2,450%, stretching the x-axis so the main point cloud is compressed; this is visible and data are not silently removed, but the chart is difficult to read. The report and inspected titles make no official wave-boundary or causal claims.",
+      "evidence": "charts/03_testing/interval_positivity_vs_case_rate_scatter.png; stage6_visualisation.py:73-77; stage6_report.md:12-16.",
+      "severity": "Medium",
+      "correction_necessary": true,
+      "recommended_correction": "Retain the full range but provide an explicitly labeled readable view or inset alongside it, and annotate out-of-range values."
+    },
+    {
+      "area": "Automated quality-check coverage",
+      "status": "PARTIAL",
+      "expected": "Automated checks should fail on mismatched chart populations, formulas, displayed sample sizes and category filters.",
+      "independent_result": "The generated checks do verify image readability/dimensions, catalog coverage, hashes, some expected counts, and display-only positivity exclusion. They do not test the rolling-average aggregation against the daily-total formula, the Stage 5 vs plotted correlation sample alignment, state-ranking category filters/common periods, or distribution-population wording. Several metadata entries (such as wave_boundaries_invented=false) are declarative rather than computed checks.",
+      "evidence": "p39_stage6_visualisation/stage6_visualisation.py:140-141; stage6_quality_checks.json.",
+      "severity": "Medium",
+      "correction_necessary": true,
+      "recommended_correction": "Add calculated assertions for these data populations, formulas, counts, and chart-to-statistic sample alignment."
+    }
+  ],
+  "files_created_by_audit": [
+    "p39_stage6_independent_audit/stage6_independent_audit.md",
+    "p39_stage6_independent_audit/stage6_independent_checks.json"
+  ],
+  "limitations": [
+    "The audit did not run or regenerate Stage 6. Visual review included all chart metadata and image integrity plus rendered inspection of representative charts across categories; every PNG was also independently opened and verified programmatically.",
+    "The Stage 6 manifest baseline covers 82 prior-stage/audit/source files. It does not provide baseline hashes for unrelated legacy output folders; the Stage 6 script's writes are confined to its own output folder."
+  ]
+}

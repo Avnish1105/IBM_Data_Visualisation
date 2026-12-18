@@ -1,0 +1,41 @@
+chart_filename,actual_chart_title,original_stage6_category,primary_dashboard_section,placement_reason,also_in_complete_gallery
+charts/01_overall_trends/confirmed_over_time.png,Confirmed Over Time,Overall trends,Project Overview,National daily trend and seven-day aggregate trend provide the project overview.,True
+charts/01_overall_trends/confirmed_7d_over_time.png,Confirmed 7D Over Time,Overall trends,Project Overview,National daily trend and seven-day aggregate trend provide the project overview.,True
+charts/01_overall_trends/deaths_over_time.png,Deaths Over Time,Overall trends,Project Overview,National daily trend and seven-day aggregate trend provide the project overview.,True
+charts/01_overall_trends/recoveries_over_time.png,Recoveries Over Time,Overall trends,Project Overview,National daily trend and seven-day aggregate trend provide the project overview.,True
+charts/02_state_comparisons/top10_confirmed.png,Top10 Confirmed,State comparisons,State Comparisons,"Direct state/UT ranking, trajectory, CFR or state-distribution comparison.",True
+charts/02_state_comparisons/top10_deaths.png,Top10 Deaths,State comparisons,State Comparisons,"Direct state/UT ranking, trajectory, CFR or state-distribution comparison.",True
+charts/02_state_comparisons/new_confirmed_small_multiples.png,New Confirmed Small Multiples,State comparisons,State Comparisons,"Direct state/UT ranking, trajectory, CFR or state-distribution comparison.",True
+charts/02_state_comparisons/new_deaths_small_multiples.png,New Deaths Small Multiples,State comparisons,State Comparisons,"Direct state/UT ranking, trajectory, CFR or state-distribution comparison.",True
+charts/02_state_comparisons/state_cfr_common_date.png,State Cfr Common Date,State comparisons,State Comparisons,"Direct state/UT ranking, trajectory, CFR or state-distribution comparison.",True
+charts/02_state_comparisons/new_confirmed_state_boxplot.png,New Confirmed State Boxplot,State comparisons,State Comparisons,"Direct state/UT ranking, trajectory, CFR or state-distribution comparison.",True
+charts/02_state_comparisons/new_deaths_state_boxplot.png,New Deaths State Boxplot,State comparisons,State Comparisons,"Direct state/UT ranking, trajectory, CFR or state-distribution comparison.",True
+charts/03_testing/total_testing_volume_over_time.png,Total Testing Volume Over Time,Testing,Dataset Overview,"Testing coverage, interval-rate or positivity time series describes measurement coverage.",True
+charts/03_testing/average_daily_testing_rate.png,Average Daily Testing Rate,Testing,Dataset Overview,"Testing coverage, interval-rate or positivity time series describes measurement coverage.",True
+charts/03_testing/testing_positivity_full_range.png,Testing Positivity Full Range,Testing,Dataset Overview,"Testing coverage, interval-rate or positivity time series describes measurement coverage.",True
+charts/03_testing/testing_positivity_in_range.png,Testing Positivity In Range,Testing,Dataset Overview,"Testing coverage, interval-rate or positivity time series describes measurement coverage.",True
+charts/03_testing/interval_positivity_over_time.png,Interval Positivity Over Time,Testing,Dataset Overview,"Testing coverage, interval-rate or positivity time series describes measurement coverage.",True
+charts/03_testing/testing_volume_vs_case_rate_scatter.png,Testing Volume Vs Case Rate Scatter,Testing,Correlation Analysis,Exact matched testing interval versus same-interval case-rate relationship.,True
+charts/03_testing/interval_positivity_vs_case_rate_scatter.png,Interval Positivity Vs Case Rate Scatter,Testing,Correlation Analysis,Exact matched testing interval versus same-interval case-rate relationship.,True
+charts/03_testing/state_testing_intensity.png,State Testing Intensity,Testing,State Comparisons,Comparable state/UT testing summary over common interval window.,True
+charts/03_testing/state_interval_positivity.png,State Interval Positivity,Testing,State Comparisons,Comparable state/UT testing summary over common interval window.,True
+charts/04_vaccination/cumulative_vaccination_doses.png,Cumulative Vaccination Doses,Vaccination,Dataset Overview,Vaccination reporting trend or interval change provides dataset temporal coverage.,True
+charts/04_vaccination/india_first_vs_second_dose.png,India First Vs Second Dose,Vaccination,Dataset Overview,Vaccination reporting trend or interval change provides dataset temporal coverage.,True
+charts/04_vaccination/state_cumulative_doses_common_date.png,State Cumulative Doses Common Date,Vaccination,State Comparisons,State/UT cumulative dose comparison at common date; India aggregate excluded.,True
+charts/04_vaccination/vaccination_interval_changes.png,Vaccination Interval Changes,Vaccination,Dataset Overview,Vaccination reporting trend or interval change provides dataset temporal coverage.,True
+charts/04_vaccination/vaccination_vs_following_cases.png,Vaccination Vs Following Cases,Vaccination,Correlation Analysis,Exploratory vaccination interval versus subsequent seven-day cases association.,True
+charts/05_distribution/daily_confirmed_histogram.png,Daily Confirmed Histogram,Distribution,Distribution Analysis,Histogram or boxplot describing a numeric distribution and retained outliers.,True
+charts/05_distribution/daily_deaths_histogram.png,Daily Deaths Histogram,Distribution,Distribution Analysis,Histogram or boxplot describing a numeric distribution and retained outliers.,True
+charts/05_distribution/daily_recoveries_histogram.png,Daily Recoveries Histogram,Distribution,Distribution Analysis,Histogram or boxplot describing a numeric distribution and retained outliers.,True
+charts/05_distribution/testing_volume_histogram.png,Testing Volume Histogram,Distribution,Distribution Analysis,Histogram or boxplot describing a numeric distribution and retained outliers.,True
+charts/05_distribution/boxplot_new_confirmed.png,Boxplot New Confirmed,Distribution,Distribution Analysis,Histogram or boxplot describing a numeric distribution and retained outliers.,True
+charts/05_distribution/boxplot_new_deaths.png,Boxplot New Deaths,Distribution,Distribution Analysis,Histogram or boxplot describing a numeric distribution and retained outliers.,True
+charts/05_distribution/boxplot_change_total_samples.png,Boxplot Change Total Samples,Distribution,Distribution Analysis,Histogram or boxplot describing a numeric distribution and retained outliers.,True
+charts/05_distribution/boxplot_interval_positivity_pct.png,Boxplot Interval Positivity Pct,Distribution,Distribution Analysis,Histogram or boxplot describing a numeric distribution and retained outliers.,True
+charts/06_correlation/correlation_heatmap.png,Correlation Heatmap,Correlation,Correlation Analysis,Association or correlation coefficient plot from Stage 5 relationships.,True
+charts/06_correlation/testing_volume_case_rate.png,Testing Volume Case Rate,Correlation,Correlation Analysis,Association or correlation coefficient plot from Stage 5 relationships.,True
+charts/06_correlation/positivity_case_rate.png,Positivity Case Rate,Correlation,Correlation Analysis,Association or correlation coefficient plot from Stage 5 relationships.,True
+charts/06_correlation/daily_cases_deaths.png,Daily Cases Deaths,Correlation,Correlation Analysis,Association or correlation coefficient plot from Stage 5 relationships.,True
+charts/06_correlation/daily_cases_recoveries.png,Daily Cases Recoveries,Correlation,Correlation Analysis,Association or correlation coefficient plot from Stage 5 relationships.,True
+charts/06_correlation/state_correlation_comparison.png,State Correlation Comparison,Correlation,Correlation Analysis,Association or correlation coefficient plot from Stage 5 relationships.,True
+charts/07_growth/early_growth_fits_small_multiples.png,Early Growth Fits Small Multiples,Growth,Statistical Analysis,Exploratory Stage 4 early-growth model fit; not a wave definition.,True
